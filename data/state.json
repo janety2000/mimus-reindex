@@ -731,6 +731,12 @@
     "status": 200,
     "timestamp": "2026-07-29T12:13:30.750187+00:00"
   },
+  "https://afghanistan.mimusjobs.com/job/security-guard/": {
+    "result": "success",
+    "site": "Afghanistan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:42.088440+00:00"
+  },
   "https://afghanistan.mimusjobs.com/job/senior-demography-consultant-afghanistan-national-role/": {
     "result": "success",
     "site": "Afghanistan",
@@ -1198,6 +1204,12 @@
     "site": "Albania",
     "status": 200,
     "timestamp": "2026-12-05T13:27:34.760650+00:00"
+  },
+  "https://albania.mimusjobs.com/job/audit-assurance-senior-analyst/": {
+    "result": "success",
+    "site": "Albania",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:43.551960+00:00"
   },
   "https://albania.mimusjobs.com/job/audit-consultant/": {
     "result": "success",
@@ -2471,6 +2483,12 @@
     "status": 200,
     "timestamp": "2026-07-19T11:04:17.050257+00:00"
   },
+  "https://algeria.mimusjobs.com/job/webflow-developer/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:44.809654+00:00"
+  },
   "https://andorra.mimusjobs.com/job/%d8%a3%d9%83%d9%85%d9%84-%d8%b7%d9%84%d8%a8%d9%83-%d8%a7%d9%84%d8%a2%d9%86/": {
     "result": "success",
     "site": "Andorra",
@@ -3311,6 +3329,12 @@
     "status": 200,
     "timestamp": "2026-11-11T12:53:27.192746+00:00"
   },
+  "https://angola.mimusjobs.com/job/director-of-human-resources/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:46.046594+00:00"
+  },
   "https://angola.mimusjobs.com/job/eletricista-1/": {
     "result": "success",
     "site": "Angola",
@@ -3821,6 +3845,12 @@
     "status": 200,
     "timestamp": "2026-12-10T21:06:34.094233+00:00"
   },
+  "https://antiguaandbarbuda.mimusjobs.com/job/freelance-peer-reviewer-urban-planning-urban-spaces-urban-de-1fd3782e6b39a0d8/": {
+    "result": "success",
+    "site": "Antiguaandbarbuda",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:47.285404+00:00"
+  },
   "https://antiguaandbarbuda.mimusjobs.com/job/front-office-agent/": {
     "result": "success",
     "site": "Antiguaandbarbuda",
@@ -3940,6 +3970,12 @@
     "site": "Antiguaandbarbuda",
     "status": 200,
     "timestamp": "2026-07-28T11:59:01.534765+00:00"
+  },
+  "https://antiguaandbarbuda.mimusjobs.com/job/record-first-person-videos-of-everyday-tasks-27ec0730adf62453/": {
+    "result": "success",
+    "site": "Antiguaandbarbuda",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:07.751152+00:00"
   },
   "https://antiguaandbarbuda.mimusjobs.com/job/remote-customer-support-associate-work-from-home-flexible-schedule/": {
     "result": "success",
@@ -4607,6 +4643,12 @@
     "status": 200,
     "timestamp": "2026-11-03T13:29:38.854082+00:00"
   },
+  "https://argentina.mimusjobs.com/job/ingeniero-electrico/": {
+    "result": "success",
+    "site": "Argentina",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:30.533227+00:00"
+  },
   "https://argentina.mimusjobs.com/job/ingeniero-industrial-para-coordinacion-de-produccion/": {
     "result": "success",
     "site": "Argentina",
@@ -4660,6 +4702,12 @@
     "site": "Argentina",
     "status": 200,
     "timestamp": "2026-10-10T11:07:53.224567+00:00"
+  },
+  "https://argentina.mimusjobs.com/job/lider-de-calidad-industrial-gestion-y-mejora-continua/": {
+    "result": "success",
+    "site": "Argentina",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:48.540931+00:00"
   },
   "https://argentina.mimusjobs.com/job/lider-de-grupo-redes-de-mercadeo/": {
     "result": "success",
@@ -5279,6 +5327,12 @@
     "status": 200,
     "timestamp": "2026-11-10T13:08:36.698471+00:00"
   },
+  "https://armenia.mimusjobs.com/job/customer-service-and-training-coordinator-kfc-cartage-valle/": {
+    "result": "success",
+    "site": "Armenia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:49.826799+00:00"
+  },
   "https://armenia.mimusjobs.com/job/desarrollador-fullstack/": {
     "result": "success",
     "site": "Armenia",
@@ -5789,6 +5843,12 @@
     "status": 200,
     "timestamp": "2026-10-02T11:08:21.853666+00:00"
   },
+  "https://austria.mimusjobs.com/job/senior-asset-manager-wind-energy/": {
+    "result": "success",
+    "site": "Austria",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:51.024310+00:00"
+  },
   "https://austria.mimusjobs.com/job/senior-business-development-manager-for-dach-region/": {
     "result": "success",
     "site": "Austria",
@@ -6232,6 +6292,12 @@
     "site": "Azerbaijan",
     "status": 200,
     "timestamp": "2026-09-10T09:00:36.172464+00:00"
+  },
+  "https://azerbaijan.mimusjobs.com/job/food-and-beverage-supervisor/": {
+    "result": "success",
+    "site": "Azerbaijan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:52.281795+00:00"
   },
   "https://azerbaijan.mimusjobs.com/job/frontend-engineer-react/": {
     "result": "success",
@@ -7697,6 +7763,12 @@
     "status": 200,
     "timestamp": "2026-09-02T08:52:50.917835+00:00"
   },
+  "https://bahamas.mimusjobs.com/job/senior-internal-auditor/": {
+    "result": "success",
+    "site": "Bahamas",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:53.500796+00:00"
+  },
   "https://bahamas.mimusjobs.com/job/senior-it-infrastructure-manager/": {
     "result": "success",
     "site": "Bahamas",
@@ -7883,6 +7955,12 @@
     "status": 200,
     "timestamp": "2026-11-03T13:29:44.613808+00:00"
   },
+  "https://bahrain.mimusjobs.com/job/clinical-orthodontics-faculty-member/": {
+    "result": "success",
+    "site": "Bahrain",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:04.125906+00:00"
+  },
   "https://bahrain.mimusjobs.com/job/compliance-monitoring-and-risk-assessment-specialist/": {
     "result": "success",
     "site": "Bahrain",
@@ -8014,6 +8092,12 @@
     "site": "Bahrain",
     "status": 200,
     "timestamp": "2026-11-15T12:18:48.940787+00:00"
+  },
+  "https://bahrain.mimusjobs.com/job/lead-project-manager-senior-level/": {
+    "result": "success",
+    "site": "Bahrain",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:54.692271+00:00"
   },
   "https://bahrain.mimusjobs.com/job/lead-solution-architect-senior/": {
     "result": "success",
@@ -8266,6 +8350,12 @@
     "site": "Bangladesh",
     "status": 200,
     "timestamp": "2026-07-19T11:03:42.208899+00:00"
+  },
+  "https://bangladesh.mimusjobs.com/job/content-specialist/": {
+    "result": "success",
+    "site": "Bangladesh",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:55.966473+00:00"
   },
   "https://bangladesh.mimusjobs.com/job/customer-support-engineer-bangladesh/": {
     "result": "success",
@@ -9263,6 +9353,12 @@
     "status": 200,
     "timestamp": "2026-10-13T12:33:45.254384+00:00"
   },
+  "https://barbados.mimusjobs.com/job/manager-corporate-learning-client-partnerships-2/": {
+    "result": "success",
+    "site": "Barbados",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:57.187455+00:00"
+  },
   "https://barbados.mimusjobs.com/job/manager-corporate-learning-client-partnerships/": {
     "result": "success",
     "site": "Barbados",
@@ -9671,6 +9767,12 @@
     "status": 200,
     "timestamp": "2026-11-03T13:29:48.018347+00:00"
   },
+  "https://belgium.mimusjobs.com/job/carrossier-treinen/": {
+    "result": "success",
+    "site": "Belgium",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:06.545843+00:00"
+  },
   "https://belgium.mimusjobs.com/job/certified-english-language-specialist/": {
     "result": "success",
     "site": "Belgium",
@@ -9694,6 +9796,12 @@
     "site": "Belgium",
     "status": 200,
     "timestamp": "2026-10-09T11:53:10.161013+00:00"
+  },
+  "https://belgium.mimusjobs.com/job/customer-service-product-manager/": {
+    "result": "success",
+    "site": "Belgium",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:58.365523+00:00"
   },
   "https://belgium.mimusjobs.com/job/design-and-development-engineer/": {
     "result": "success",
@@ -10577,6 +10685,12 @@
     "status": 200,
     "timestamp": "2026-08-13T09:14:55.582853+00:00"
   },
+  "https://belize.mimusjobs.com/job/python-ai-engineer-remote-work/": {
+    "result": "success",
+    "site": "Belize",
+    "status": 200,
+    "timestamp": "2026-12-11T21:50:59.582110+00:00"
+  },
   "https://belize.mimusjobs.com/job/qeqchi-audio-transcription-specialist/": {
     "result": "success",
     "site": "Belize",
@@ -11278,6 +11392,12 @@
     "site": "Benin",
     "status": 200,
     "timestamp": "2026-12-07T15:33:36.746212+00:00"
+  },
+  "https://benin.mimusjobs.com/job/engineering-technician-production-grade-a-constructive-design-technician-department-of-defence-department-of-defence-careervacancies-co-za-2/": {
+    "result": "success",
+    "site": "Benin",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:00.768719+00:00"
   },
   "https://benin.mimusjobs.com/job/engineering-technician-production-grade-a-constructive-design-technician-department-of-defence-department-of-defence-careervacancies-co-za/": {
     "result": "success",
@@ -12521,6 +12641,12 @@
     "status": 200,
     "timestamp": "2026-11-09T13:23:36.959662+00:00"
   },
+  "https://bolivia.mimusjobs.com/job/pasante-de-qa/": {
+    "result": "success",
+    "site": "Bolivia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:02.035420+00:00"
+  },
   "https://bolivia.mimusjobs.com/job/pasante-diseno-grafico/": {
     "result": "success",
     "site": "Bolivia",
@@ -13031,6 +13157,12 @@
     "status": 200,
     "timestamp": "2026-11-10T13:08:35.543343+00:00"
   },
+  "https://botswana.mimusjobs.com/job/fleet-customer-care-coordinator-andrew-car-rental/": {
+    "result": "success",
+    "site": "Botswana",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:03.189884+00:00"
+  },
   "https://botswana.mimusjobs.com/job/gourmet-chef-the-jungle-resort/": {
     "result": "success",
     "site": "Botswana",
@@ -13271,6 +13403,12 @@
     "status": 200,
     "timestamp": "2026-08-10T09:23:29.114457+00:00"
   },
+  "https://brazil.mimusjobs.com/job/ajudante-de-geracao-frio-lucas-do-rio-verde-mt/": {
+    "result": "success",
+    "site": "Brazil",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:59.333887+00:00"
+  },
   "https://brazil.mimusjobs.com/job/ajudante-de-governanca-ubatuba-spubatuba-spfull-time-employee/": {
     "result": "success",
     "site": "Brazil",
@@ -13420,6 +13558,12 @@
     "site": "Brazil",
     "status": 200,
     "timestamp": "2026-09-25T09:49:00.867030+00:00"
+  },
+  "https://brazil.mimusjobs.com/job/assistente-comercial-mi/": {
+    "result": "success",
+    "site": "Brazil",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:04.375940+00:00"
   },
   "https://brazil.mimusjobs.com/job/assistente-de-agente-maritimo-junior-rio-de-janeiro-rj/": {
     "result": "success",
@@ -14345,6 +14489,12 @@
     "status": 200,
     "timestamp": "2026-12-03T04:05:21.009282+00:00"
   },
+  "https://brunei.mimusjobs.com/job/5000-6/": {
+    "result": "success",
+    "site": "Brunei",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:05.566721+00:00"
+  },
   "https://brunei.mimusjobs.com/job/5000/": {
     "result": "success",
     "site": "Brunei",
@@ -15046,6 +15196,12 @@
     "site": "Burma",
     "status": 200,
     "timestamp": "2026-12-03T04:02:17.892696+00:00"
+  },
+  "https://burma.mimusjobs.com/job/expression-of-interest-for-external-audit-services-2021202/": {
+    "result": "success",
+    "site": "Burma",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:06.758861+00:00"
   },
   "https://burma.mimusjobs.com/job/finance-manager/": {
     "result": "success",
@@ -16403,6 +16559,12 @@
     "status": 200,
     "timestamp": "2026-08-30T10:06:02.707344+00:00"
   },
+  "https://burundi.mimusjobs.com/job/sponsorship-business-officer-charg-de-la-gestion-de-la-base-da206cba56b6af6b/": {
+    "result": "success",
+    "site": "Burundi",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:08.006014+00:00"
+  },
   "https://burundi.mimusjobs.com/job/staff-surgeon-f56c5a7bd4fcab48/": {
     "result": "success",
     "site": "Burundi",
@@ -16828,6 +16990,12 @@
     "site": "Cambodia",
     "status": 200,
     "timestamp": "2026-11-10T13:05:23.280461+00:00"
+  },
+  "https://cambodia.mimusjobs.com/job/software-developer-python/": {
+    "result": "success",
+    "site": "Cambodia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:09.188578+00:00"
   },
   "https://cambodia.mimusjobs.com/job/spontanbewerbung/": {
     "result": "success",
@@ -17447,6 +17615,12 @@
     "status": 200,
     "timestamp": "2026-10-12T12:31:14.106569+00:00"
   },
+  "https://cameroon.mimusjobs.com/job/kezelofej/": {
+    "result": "success",
+    "site": "Cameroon",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:16.132123+00:00"
+  },
   "https://cameroon.mimusjobs.com/job/kura-csomagok-10-kedvezmennyel-2/": {
     "result": "success",
     "site": "Cameroon",
@@ -17878,6 +18052,12 @@
     "site": "Cameroon",
     "status": 200,
     "timestamp": "2026-11-20T13:01:36.361938+00:00"
+  },
+  "https://cameroon.mimusjobs.com/job/web-development-internship/": {
+    "result": "success",
+    "site": "Cameroon",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:10.375054+00:00"
   },
   "https://cameroon.mimusjobs.com/job/web/": {
     "result": "success",
@@ -18683,6 +18863,12 @@
     "status": 200,
     "timestamp": "2026-09-09T08:58:18.226462+00:00"
   },
+  "https://canada.mimusjobs.com/job/relationship-manager-business-banking/": {
+    "result": "success",
+    "site": "Canada",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:11.579682+00:00"
+  },
   "https://canada.mimusjobs.com/job/remote-customer-assistant-administration/": {
     "result": "success",
     "site": "Canada",
@@ -18964,6 +19150,12 @@
     "site": "Capeverde",
     "status": 200,
     "timestamp": "2026-10-14T10:19:53.877528+00:00"
+  },
+  "https://capeverde.mimusjobs.com/job/lead-auditor-ey-cabo-verde-cidade-the-praia/": {
+    "result": "success",
+    "site": "Capeverde",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:12.766268+00:00"
   },
   "https://capeverde.mimusjobs.com/job/licensed-behavioral-health-coaches-in-cabo-verde/": {
     "result": "success",
@@ -20555,6 +20747,12 @@
     "status": 200,
     "timestamp": "2026-12-09T18:37:22.618504+00:00"
   },
+  "https://chad.mimusjobs.com/job/professeur-dexpression-orale-anglais-nouvelles-studentjob-be/": {
+    "result": "success",
+    "site": "Chad",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:13.998619+00:00"
+  },
   "https://chad.mimusjobs.com/job/professeur-dexpression-orale-anglais-stavelot-studentjob-be/": {
     "result": "success",
     "site": "Chad",
@@ -21424,6 +21622,12 @@
     "site": "Chile",
     "status": 200,
     "timestamp": "2026-10-14T10:17:03.603894+00:00"
+  },
+  "https://chile.mimusjobs.com/job/latam-hus-solutions-manager/": {
+    "result": "success",
+    "site": "Chile",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:15.185620+00:00"
   },
   "https://chile.mimusjobs.com/job/lavador-puerto-montt/": {
     "result": "success",
@@ -22691,6 +22895,12 @@
     "status": 200,
     "timestamp": "2026-08-04T12:10:38.971031+00:00"
   },
+  "https://colombia.mimusjobs.com/job/rn/": {
+    "result": "success",
+    "site": "Colombia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:16.367724+00:00"
+  },
   "https://colombia.mimusjobs.com/job/secretaria-academica-bogota/": {
     "result": "success",
     "site": "Colombia",
@@ -22919,6 +23129,12 @@
     "status": 200,
     "timestamp": "2026-08-10T09:26:25.620306+00:00"
   },
+  "https://comoros.mimusjobs.com/job/freelance-transcriptionist-finnish-language-task-based-9941e28618b65ad2/": {
+    "result": "success",
+    "site": "Comoros",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:17.553311+00:00"
+  },
   "https://comoros.mimusjobs.com/job/full-stack-engineer-annotator/": {
     "result": "success",
     "site": "Comoros",
@@ -23104,6 +23320,12 @@
     "site": "Congo",
     "status": 200,
     "timestamp": "2026-11-15T12:15:56.514088+00:00"
+  },
+  "https://congo.mimusjobs.com/job/agent-de-support-clientele-international-h-f-4/": {
+    "result": "success",
+    "site": "Congo",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:18.737122+00:00"
   },
   "https://congo.mimusjobs.com/job/agent-de-support-clientele-international-h-f/": {
     "result": "success",
@@ -24407,6 +24629,12 @@
     "status": 200,
     "timestamp": "2026-08-14T09:01:36.434296+00:00"
   },
+  "https://congobrazzaville.mimusjobs.com/job/international-digital-education-consultant-gpetech4ed-office-based-with-travel/": {
+    "result": "success",
+    "site": "Congobrazzaville",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:19.972064+00:00"
+  },
   "https://congobrazzaville.mimusjobs.com/job/investment-specialist-npsa11-kinshasa-democratic-republic-of-congo-uncdf-open-to-internal-and-external-applicants/": {
     "result": "success",
     "site": "Congobrazzaville",
@@ -25282,6 +25510,12 @@
     "site": "Costarica",
     "status": 200,
     "timestamp": "2026-09-07T09:18:51.438821+00:00"
+  },
+  "https://costarica.mimusjobs.com/job/customer-engineer/": {
+    "result": "success",
+    "site": "Costarica",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:21.128961+00:00"
   },
   "https://costarica.mimusjobs.com/job/customer-experience-aftermarket/": {
     "result": "success",
@@ -26375,6 +26609,12 @@
     "status": 200,
     "timestamp": "2026-11-06T12:48:17.452246+00:00"
   },
+  "https://cotedivoire.mimusjobs.com/job/directeur-technique-directrice-technique/": {
+    "result": "success",
+    "site": "Cotedivoire",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:22.303424+00:00"
+  },
   "https://cotedivoire.mimusjobs.com/job/director-monitoring-evaluation-and-learning-mel/": {
     "result": "success",
     "site": "Cotedivoire",
@@ -27131,6 +27371,12 @@
     "status": 200,
     "timestamp": "2026-10-31T11:34:52.025874+00:00"
   },
+  "https://croatia.mimusjobs.com/job/graduate-trainee/": {
+    "result": "success",
+    "site": "Croatia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:23.494819+00:00"
+  },
   "https://croatia.mimusjobs.com/job/graphic-designer-data-visualization-remote-contract/": {
     "result": "success",
     "site": "Croatia",
@@ -27532,6 +27778,12 @@
     "site": "Cyprus",
     "status": 200,
     "timestamp": "2026-11-29T13:31:24.322721+00:00"
+  },
+  "https://cyprus.mimusjobs.com/job/french-speaking-client-experience-representative/": {
+    "result": "success",
+    "site": "Cyprus",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:24.677806+00:00"
   },
   "https://cyprus.mimusjobs.com/job/global-business-development-manager-turkey/": {
     "result": "success",
@@ -28102,6 +28354,12 @@
     "site": "Czechia",
     "status": 200,
     "timestamp": "2026-11-28T13:21:48.019214+00:00"
+  },
+  "https://czechia.mimusjobs.com/job/emea-channel-marketing-specialist/": {
+    "result": "success",
+    "site": "Czechia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:25.922172+00:00"
   },
   "https://czechia.mimusjobs.com/job/emea-planner-buyer/": {
     "result": "success",
@@ -29326,6 +29584,12 @@
     "site": "Denmark",
     "status": 200,
     "timestamp": "2026-09-29T10:54:29.233129+00:00"
+  },
+  "https://denmark.mimusjobs.com/job/introduktionsstilling-i-plastikkirurgi-esbjerg-og-grindsted-sygehus/": {
+    "result": "success",
+    "site": "Denmark",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:27.109053+00:00"
   },
   "https://denmark.mimusjobs.com/job/kokkenassistent/": {
     "result": "success",
@@ -30737,6 +31001,12 @@
     "status": 200,
     "timestamp": "2026-09-09T08:58:27.298629+00:00"
   },
+  "https://djibouti.mimusjobs.com/job/video-game-composer/": {
+    "result": "success",
+    "site": "Djibouti",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:28.274037+00:00"
+  },
   "https://djibouti.mimusjobs.com/job/virtual-customer-support-agent-french-english-100-remote/": {
     "result": "success",
     "site": "Djibouti",
@@ -30886,6 +31156,12 @@
     "site": "Dominica",
     "status": 200,
     "timestamp": "2026-12-09T18:34:54.900480+00:00"
+  },
+  "https://dominica.mimusjobs.com/job/freelance-peer-reviewer-transport-c8d86fba96857cbf/": {
+    "result": "success",
+    "site": "Dominica",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:29.457967+00:00"
   },
   "https://dominica.mimusjobs.com/job/group-chief-financial-officer-group-cfo/": {
     "result": "success",
@@ -31565,6 +31841,12 @@
     "status": 200,
     "timestamp": "2026-08-30T10:03:55.438384+00:00"
   },
+  "https://dominicanrepublic.mimusjobs.com/job/jefe-a-formacion/": {
+    "result": "success",
+    "site": "Dominicanrepublic",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:30.640735+00:00"
+  },
   "https://dominicanrepublic.mimusjobs.com/job/jumbo-bavaro-asistente-inventario/": {
     "result": "success",
     "site": "Dominicanrepublic",
@@ -32044,6 +32326,12 @@
     "site": "Ecuador",
     "status": 200,
     "timestamp": "2026-11-04T13:14:24.469991+00:00"
+  },
+  "https://ecuador.mimusjobs.com/job/analista-de-calidad-de-materiales/": {
+    "result": "success",
+    "site": "Ecuador",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:31.881023+00:00"
   },
   "https://ecuador.mimusjobs.com/job/analista-de-calidad/": {
     "result": "success",
@@ -33575,6 +33863,12 @@
     "status": 200,
     "timestamp": "2026-08-12T09:08:01.116432+00:00"
   },
+  "https://egypt.mimusjobs.com/job/principal-mechanical-engineering-specialist/": {
+    "result": "success",
+    "site": "Egypt",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:33.054393+00:00"
+  },
   "https://egypt.mimusjobs.com/job/process-improvement-and-efficiency-manager/": {
     "result": "success",
     "site": "Egypt",
@@ -34661,6 +34955,12 @@
     "status": 200,
     "timestamp": "2026-10-03T10:59:04.913321+00:00"
   },
+  "https://elsalvador.mimusjobs.com/job/inventario-hombre/": {
+    "result": "success",
+    "site": "Elsalvador",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:34.238627+00:00"
+  },
   "https://elsalvador.mimusjobs.com/job/it-recruiter-remote-work/": {
     "result": "success",
     "site": "Elsalvador",
@@ -35621,6 +35921,12 @@
     "status": 200,
     "timestamp": "2026-09-10T08:57:41.127531+00:00"
   },
+  "https://equatorialguinea.mimusjobs.com/job/rigger-scaffolder-e9f77be3f206dfa4/": {
+    "result": "success",
+    "site": "Equatorialguinea",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:35.424972+00:00"
+  },
   "https://equatorialguinea.mimusjobs.com/job/risk-analyst/": {
     "result": "success",
     "site": "Equatorialguinea",
@@ -36262,6 +36568,12 @@
     "site": "Estonia",
     "status": 200,
     "timestamp": "2026-08-30T10:04:01.950574+00:00"
+  },
+  "https://estonia.mimusjobs.com/job/credit-risk-manager/": {
+    "result": "success",
+    "site": "Estonia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:36.608297+00:00"
   },
   "https://estonia.mimusjobs.com/job/customer-service-specialists-with-estonian-language/": {
     "result": "success",
@@ -37348,6 +37660,12 @@
     "site": "Ethiopia",
     "status": 200,
     "timestamp": "2026-12-07T15:37:04.058392+00:00"
+  },
+  "https://ethiopia.mimusjobs.com/job/chief-financial-and-administrative-officer/": {
+    "result": "success",
+    "site": "Ethiopia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:37.850662+00:00"
   },
   "https://ethiopia.mimusjobs.com/job/chief-legal-counsel-credit-operations/": {
     "result": "success",
@@ -39065,6 +39383,12 @@
     "status": 200,
     "timestamp": "2026-11-22T12:45:07.550321+00:00"
   },
+  "https://fiji.mimusjobs.com/job/porter/": {
+    "result": "success",
+    "site": "Fiji",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:39.037956+00:00"
+  },
   "https://fiji.mimusjobs.com/job/production-planner/": {
     "result": "success",
     "site": "Fiji",
@@ -39208,6 +39532,12 @@
     "site": "Fiji",
     "status": 200,
     "timestamp": "2026-08-04T12:10:58.332575+00:00"
+  },
+  "https://fiji.mimusjobs.com/job/senior-manager-mfs-risk-compliance/": {
+    "result": "success",
+    "site": "Fiji",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:01.747289+00:00"
   },
   "https://fiji.mimusjobs.com/job/senior-plumber/": {
     "result": "success",
@@ -40193,6 +40523,12 @@
     "status": 200,
     "timestamp": "2026-10-12T12:31:41.823794+00:00"
   },
+  "https://finland.mimusjobs.com/job/technical-operations-coordinator/": {
+    "result": "success",
+    "site": "Finland",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:40.217555+00:00"
+  },
   "https://finland.mimusjobs.com/job/technology-lead-bmc-remedy/": {
     "result": "success",
     "site": "Finland",
@@ -40925,6 +41261,12 @@
     "status": 200,
     "timestamp": "2026-11-20T13:02:02.305924+00:00"
   },
+  "https://france.mimusjobs.com/job/junior-react-developer/": {
+    "result": "success",
+    "site": "France",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:41.406513+00:00"
+  },
   "https://france.mimusjobs.com/job/key-account-trade-marketing-intern/": {
     "result": "success",
     "site": "France",
@@ -41320,6 +41662,12 @@
     "site": "Gabon",
     "status": 200,
     "timestamp": "2026-11-16T12:54:17.213751+00:00"
+  },
+  "https://gabon.mimusjobs.com/job/bilingual-french-english-customer-support-specialist/": {
+    "result": "success",
+    "site": "Gabon",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:42.593823+00:00"
   },
   "https://gabon.mimusjobs.com/job/bilingual-french-english-remote-customer-support-representative/": {
     "result": "success",
@@ -42023,6 +42371,12 @@
     "status": 200,
     "timestamp": "2026-11-20T13:02:04.562556+00:00"
   },
+  "https://gambia.mimusjobs.com/job/school-manager/": {
+    "result": "success",
+    "site": "Gambia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:43.833362+00:00"
+  },
   "https://gambia.mimusjobs.com/job/senior-communications-and-creative-specialist/": {
     "result": "success",
     "site": "Gambia",
@@ -42400,6 +42754,12 @@
     "site": "Georgia",
     "status": 200,
     "timestamp": "2026-10-07T11:35:09.499946+00:00"
+  },
+  "https://georgia.mimusjobs.com/job/senior-executive-administrative-assistant/": {
+    "result": "success",
+    "site": "Georgia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:45.764836+00:00"
   },
   "https://georgia.mimusjobs.com/job/senior-financial-executive-chief-accounting-officer/": {
     "result": "success",
@@ -43421,6 +43781,12 @@
     "status": 200,
     "timestamp": "2026-09-30T11:27:28.970601+00:00"
   },
+  "https://germany.mimusjobs.com/job/vertriebsmitarbeiter-m-w-d/": {
+    "result": "success",
+    "site": "Germany",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:46.960488+00:00"
+  },
   "https://germany.mimusjobs.com/job/visual-merchandiser-wilhelmshaven-m-w-d/": {
     "result": "success",
     "site": "Germany",
@@ -43510,6 +43876,12 @@
     "site": "Ghana",
     "status": 200,
     "timestamp": "2026-09-30T11:27:30.090794+00:00"
+  },
+  "https://ghana.mimusjobs.com/job/corporate-lead-generation-team-leads/": {
+    "result": "success",
+    "site": "Ghana",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:48.157334+00:00"
   },
   "https://ghana.mimusjobs.com/job/credit-analyst-aim/": {
     "result": "success",
@@ -43846,6 +44218,12 @@
     "site": "Greece",
     "status": 200,
     "timestamp": "2026-11-24T15:10:21.643563+00:00"
+  },
+  "https://greece.mimusjobs.com/job/370/": {
+    "result": "success",
+    "site": "Greece",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:49.364106+00:00"
   },
   "https://greece.mimusjobs.com/job/49/": {
     "result": "success",
@@ -45311,6 +45689,12 @@
     "status": 200,
     "timestamp": "2026-08-07T08:40:47.078723+00:00"
   },
+  "https://grenada.mimusjobs.com/job/remote-pov-video-recording-choose-your-own-hours-f81cd1a1c9218f1f/": {
+    "result": "success",
+    "site": "Grenada",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:50.603961+00:00"
+  },
   "https://grenada.mimusjobs.com/job/reservation-support-representative/": {
     "result": "success",
     "site": "Grenada",
@@ -46109,6 +46493,12 @@
     "status": 200,
     "timestamp": "2026-07-29T12:14:17.053014+00:00"
   },
+  "https://guatemala.mimusjobs.com/job/full-stack-developer-python/": {
+    "result": "success",
+    "site": "Guatemala",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:51.794013+00:00"
+  },
   "https://guatemala.mimusjobs.com/job/full-stack-engineer-id67833/": {
     "result": "success",
     "site": "Guatemala",
@@ -46613,6 +47003,12 @@
     "status": 200,
     "timestamp": "2026-11-04T13:17:14.885734+00:00"
   },
+  "https://guinea.mimusjobs.com/job/annonce-pour-le-recrutement-d-un-e-charge-e-de-la-collecte-d-5f7534adcc3ac90e/": {
+    "result": "success",
+    "site": "Guinea",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:52.979806+00:00"
+  },
   "https://guinea.mimusjobs.com/job/anwendungstechniker-m-w-d/": {
     "result": "success",
     "site": "Guinea",
@@ -46756,6 +47152,12 @@
     "site": "Guinea",
     "status": 200,
     "timestamp": "2026-07-25T10:31:28.177940+00:00"
+  },
+  "https://guinea.mimusjobs.com/job/electrician-team-leader-30682f6baa8e8fa1/": {
+    "result": "success",
+    "site": "Guinea",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:00.573079+00:00"
   },
   "https://guinea.mimusjobs.com/job/electricien/": {
     "result": "success",
@@ -48167,6 +48569,12 @@
     "status": 200,
     "timestamp": "2026-12-01T22:47:40.868996+00:00"
   },
+  "https://guyana.mimusjobs.com/job/farm-insurance/": {
+    "result": "success",
+    "site": "Guyana",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:54.175314+00:00"
+  },
   "https://guyana.mimusjobs.com/job/field-engineer-trainee/": {
     "result": "success",
     "site": "Guyana",
@@ -48220,6 +48628,12 @@
     "site": "Guyana",
     "status": 200,
     "timestamp": "2026-11-11T12:54:26.611045+00:00"
+  },
+  "https://guyana.mimusjobs.com/job/how-do-i-get-into-the-practical-special-effects-industry/": {
+    "result": "success",
+    "site": "Guyana",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:10.135954+00:00"
   },
   "https://guyana.mimusjobs.com/job/idb-invest-legal-senior-associates-or-officers-talent-pool/": {
     "result": "success",
@@ -48964,6 +49378,12 @@
     "site": "Haiti",
     "status": 200,
     "timestamp": "2026-08-09T06:35:51.364181+00:00"
+  },
+  "https://haiti.mimusjobs.com/job/corporate-securities-associate-public-company-advisors-team-multiple-offices/": {
+    "result": "success",
+    "site": "Haiti",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:55.325308+00:00"
   },
   "https://haiti.mimusjobs.com/job/delegado-a-de-desarrollo-comunitario-en-haiti/": {
     "result": "success",
@@ -50603,6 +51023,12 @@
     "status": 200,
     "timestamp": "2026-09-09T09:00:17.982550+00:00"
   },
+  "https://honduras.mimusjobs.com/job/settlement-specialist/": {
+    "result": "success",
+    "site": "Honduras",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:56.564798+00:00"
+  },
   "https://honduras.mimusjobs.com/job/spanish-interpreter-tegucigalpa-honduras/": {
     "result": "success",
     "site": "Honduras",
@@ -50812,6 +51238,12 @@
     "site": "Hongkong",
     "status": 200,
     "timestamp": "2026-11-23T14:31:09.866831+00:00"
+  },
+  "https://hongkong.mimusjobs.com/job/butler-service-desk-agent/": {
+    "result": "success",
+    "site": "Hongkong",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:57.753439+00:00"
   },
   "https://hongkong.mimusjobs.com/job/cargo-sales-specialist-hong-kong/": {
     "result": "success",
@@ -51052,6 +51484,12 @@
     "site": "Hongkong",
     "status": 200,
     "timestamp": "2026-12-01T22:47:30.164792+00:00"
+  },
+  "https://hongkong.mimusjobs.com/job/retail-associate-sales-support-specialist/": {
+    "result": "success",
+    "site": "Hongkong",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:02.936866+00:00"
   },
   "https://hongkong.mimusjobs.com/job/rewards-and-talent-strategy-consulting-analyst/": {
     "result": "success",
@@ -51808,6 +52246,12 @@
     "site": "Hungary",
     "status": 200,
     "timestamp": "2026-11-06T12:51:00.228794+00:00"
+  },
+  "https://hungary.mimusjobs.com/job/medical-manager/": {
+    "result": "success",
+    "site": "Hungary",
+    "status": 200,
+    "timestamp": "2026-12-11T21:51:58.939466+00:00"
   },
   "https://hungary.mimusjobs.com/job/mes-application-integrator/": {
     "result": "success",
@@ -52991,6 +53435,12 @@
     "status": 200,
     "timestamp": "2026-10-02T11:06:31.875116+00:00"
   },
+  "https://india.mimusjobs.com/job/rmo/": {
+    "result": "success",
+    "site": "India",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:00.119668+00:00"
+  },
   "https://india.mimusjobs.com/job/safety-manager-mro-engineering/": {
     "result": "success",
     "site": "India",
@@ -53572,6 +54022,12 @@
     "site": "Indonesia",
     "status": 200,
     "timestamp": "2026-12-06T13:41:00.695601+00:00"
+  },
+  "https://indonesia.mimusjobs.com/job/senior-finance-team-member/": {
+    "result": "success",
+    "site": "Indonesia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:01.366574+00:00"
   },
   "https://indonesia.mimusjobs.com/job/senior-project-management-professional/": {
     "result": "success",
@@ -54317,6 +54773,12 @@
     "status": 200,
     "timestamp": "2026-09-06T08:44:43.932690+00:00"
   },
+  "https://iraq.mimusjobs.com/job/open-rank-faculty-optometry-and-vision-science/": {
+    "result": "success",
+    "site": "Iraq",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:02.551878+00:00"
+  },
   "https://iraq.mimusjobs.com/job/open-rank-faculty-psychology-fall-spring-2025-26/": {
     "result": "success",
     "site": "Iraq",
@@ -54940,6 +55402,12 @@
     "site": "Ireland",
     "status": 200,
     "timestamp": "2026-12-06T13:41:07.645763+00:00"
+  },
+  "https://ireland.mimusjobs.com/job/document-control-specialist/": {
+    "result": "success",
+    "site": "Ireland",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:03.736890+00:00"
   },
   "https://ireland.mimusjobs.com/job/document-controller/": {
     "result": "success",
@@ -55864,6 +56332,12 @@
     "site": "Israel",
     "status": 200,
     "timestamp": "2026-12-06T13:38:53.807588+00:00"
+  },
+  "https://israel.mimusjobs.com/job/field-solutions-application-engineer/": {
+    "result": "success",
+    "site": "Israel",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:05.008233+00:00"
   },
   "https://israel.mimusjobs.com/job/founding-engineer/": {
     "result": "success",
@@ -57059,6 +57533,12 @@
     "status": 200,
     "timestamp": "2026-09-05T08:28:07.282255+00:00"
   },
+  "https://italy.mimusjobs.com/job/responsabile-a-punto-vendita-per-grande-distribuzione/": {
+    "result": "success",
+    "site": "Italy",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:06.207443+00:00"
+  },
   "https://italy.mimusjobs.com/job/responsabile-colazioni/": {
     "result": "success",
     "site": "Italy",
@@ -57262,6 +57742,12 @@
     "site": "Jamaica",
     "status": 200,
     "timestamp": "2026-08-19T05:37:33.204864+00:00"
+  },
+  "https://jamaica.mimusjobs.com/job/cabin-agent-jm/": {
+    "result": "success",
+    "site": "Jamaica",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:07.535216+00:00"
   },
   "https://jamaica.mimusjobs.com/job/chatbot-developer-whatsapp-telegram-discord-freelance/": {
     "result": "success",
@@ -58229,6 +58715,12 @@
     "status": 200,
     "timestamp": "2026-08-27T15:22:08.299945+00:00"
   },
+  "https://japan.mimusjobs.com/job/3/": {
+    "result": "success",
+    "site": "Japan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:08.787045+00:00"
+  },
   "https://japan.mimusjobs.com/job/30/": {
     "result": "success",
     "site": "Japan",
@@ -58925,6 +59417,12 @@
     "status": 200,
     "timestamp": "2026-09-20T09:26:55.326439+00:00"
   },
+  "https://japan.mimusjobs.com/job/pracovnik-udrzby/": {
+    "result": "success",
+    "site": "Japan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:11.315839+00:00"
+  },
   "https://japan.mimusjobs.com/job/product-operations-manager-japan/": {
     "result": "success",
     "site": "Japan",
@@ -59278,6 +59776,12 @@
     "site": "Jordan",
     "status": 200,
     "timestamp": "2026-12-04T05:26:01.433946+00:00"
+  },
+  "https://jordan.mimusjobs.com/job/hotel-hygiene-and-sanitation-manager/": {
+    "result": "success",
+    "site": "Jordan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:10.045948+00:00"
   },
   "https://jordan.mimusjobs.com/job/housekeeping-supervisor/": {
     "result": "success",
@@ -59932,6 +60436,12 @@
     "site": "Kazakhstan",
     "status": 200,
     "timestamp": "2026-09-07T09:19:14.040919+00:00"
+  },
+  "https://kazakhstan.mimusjobs.com/job/kazakh-language-expert-remote/": {
+    "result": "success",
+    "site": "Kazakhstan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:11.512653+00:00"
   },
   "https://kazakhstan.mimusjobs.com/job/kazakh-speaking-client-relations-manager/": {
     "result": "success",
@@ -60653,6 +61163,12 @@
     "status": 200,
     "timestamp": "2026-12-09T18:35:33.028701+00:00"
   },
+  "https://kenya.mimusjobs.com/job/physical-planner-interns/": {
+    "result": "success",
+    "site": "Kenya",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:12.704129+00:00"
+  },
   "https://kenya.mimusjobs.com/job/plumbing-technology/": {
     "result": "success",
     "site": "Kenya",
@@ -60826,6 +61342,12 @@
     "site": "Kosovo",
     "status": 200,
     "timestamp": "2026-10-31T11:35:40.040252+00:00"
+  },
+  "https://kosovo.mimusjobs.com/job/expert-opportunity-native-albanian-speaker-20-hr-7f1ade14fb449fed/": {
+    "result": "success",
+    "site": "Kosovo",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:13.947692+00:00"
   },
   "https://kosovo.mimusjobs.com/job/food-and-drinks-supervisor/": {
     "result": "success",
@@ -61198,6 +61720,12 @@
     "site": "Kuwait",
     "status": 200,
     "timestamp": "2026-08-20T04:57:05.956959+00:00"
+  },
+  "https://kuwait.mimusjobs.com/job/computer-science-and-information-systems-adjunct-faculty/": {
+    "result": "success",
+    "site": "Kuwait",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:15.184482+00:00"
   },
   "https://kuwait.mimusjobs.com/job/cook-1/": {
     "result": "success",
@@ -62122,6 +62650,12 @@
     "site": "Kyrgyzstan",
     "status": 200,
     "timestamp": "2026-07-30T11:50:43.036605+00:00"
+  },
+  "https://kyrgyzstan.mimusjobs.com/job/ai-solution-architect/": {
+    "result": "success",
+    "site": "Kyrgyzstan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:16.369570+00:00"
   },
   "https://kyrgyzstan.mimusjobs.com/job/akamai-security-expert/": {
     "result": "success",
@@ -63143,6 +63677,12 @@
     "status": 200,
     "timestamp": "2026-12-01T22:45:32.138760+00:00"
   },
+  "https://laos.mimusjobs.com/job/assistant-en-gestion-financiere-et-comptable-f-h-8/": {
+    "result": "success",
+    "site": "Laos",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:25.711832+00:00"
+  },
   "https://laos.mimusjobs.com/job/assistant-en-gestion-financiere-et-comptable-f-h/": {
     "result": "success",
     "site": "Laos",
@@ -63406,6 +63946,12 @@
     "site": "Laos",
     "status": 200,
     "timestamp": "2026-12-05T13:28:59.609290+00:00"
+  },
+  "https://laos.mimusjobs.com/job/helical-machinery-equipment-operator/": {
+    "result": "success",
+    "site": "Laos",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:17.529052+00:00"
   },
   "https://laos.mimusjobs.com/job/helical-machinery-operations-technician/": {
     "result": "success",
@@ -64781,6 +65327,12 @@
     "status": 200,
     "timestamp": "2026-11-11T12:54:47.073338+00:00"
   },
+  "https://latvia.mimusjobs.com/job/senior-lead-it-recruiter-at-syntx-ai/": {
+    "result": "success",
+    "site": "Latvia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:18.718496+00:00"
+  },
   "https://latvia.mimusjobs.com/job/senior-lead-sap-fi-ca-brim-consultant/": {
     "result": "success",
     "site": "Latvia",
@@ -65032,6 +65584,12 @@
     "site": "Lebanon",
     "status": 200,
     "timestamp": "2026-12-05T13:29:01.931846+00:00"
+  },
+  "https://lebanon.mimusjobs.com/job/bilingual-remote-customer-support-representative-in-french/": {
+    "result": "success",
+    "site": "Lebanon",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:19.960695+00:00"
   },
   "https://lebanon.mimusjobs.com/job/business-development-associate-sales-growth/": {
     "result": "success",
@@ -65699,6 +66257,12 @@
     "status": 200,
     "timestamp": "2026-10-03T11:01:29.066048+00:00"
   },
+  "https://liberia.mimusjobs.com/job/executive-connection-planning/": {
+    "result": "success",
+    "site": "Liberia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:28.104940+00:00"
+  },
   "https://liberia.mimusjobs.com/job/exodus/": {
     "result": "success",
     "site": "Liberia",
@@ -66100,6 +66664,12 @@
     "site": "Liberia",
     "status": 200,
     "timestamp": "2026-07-22T11:43:34.343632+00:00"
+  },
+  "https://liberia.mimusjobs.com/job/risk-analyst/": {
+    "result": "success",
+    "site": "Liberia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:21.152962+00:00"
   },
   "https://liberia.mimusjobs.com/job/rmm-automation-consultant/": {
     "result": "success",
@@ -66562,6 +67132,12 @@
     "site": "Libya",
     "status": 200,
     "timestamp": "2026-11-13T12:20:53.042871+00:00"
+  },
+  "https://libya.mimusjobs.com/job/professional-mechanical-design-engineer/": {
+    "result": "success",
+    "site": "Libya",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:22.340893+00:00"
   },
   "https://libya.mimusjobs.com/job/qs-mep/": {
     "result": "success",
@@ -67637,6 +68213,12 @@
     "status": 200,
     "timestamp": "2026-09-25T09:49:49.147861+00:00"
   },
+  "https://luxembourg.mimusjobs.com/job/customer-service-representative-en-fr/": {
+    "result": "success",
+    "site": "Luxembourg",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:23.533040+00:00"
+  },
   "https://luxembourg.mimusjobs.com/job/data-engineer-amazon-customer-service-data-analytics-support-hub/": {
     "result": "success",
     "site": "Luxembourg",
@@ -68471,6 +69053,12 @@
     "status": 200,
     "timestamp": "2026-11-17T13:21:01.826650+00:00"
   },
+  "https://macao.mimusjobs.com/job/digital-content-specialist-fr/": {
+    "result": "success",
+    "site": "Macao",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:24.725542+00:00"
+  },
   "https://macao.mimusjobs.com/job/director-of-elite-resort-operations/": {
     "result": "success",
     "site": "Macao",
@@ -68818,6 +69406,12 @@
     "site": "Macedonia",
     "status": 200,
     "timestamp": "2026-10-12T12:32:23.255123+00:00"
+  },
+  "https://macedonia.mimusjobs.com/job/ai-loop-engineer-845d4cea9440d686/": {
+    "result": "success",
+    "site": "Macedonia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:25.969136+00:00"
   },
   "https://macedonia.mimusjobs.com/job/ai-search-engineer-6c2e475799ef987f/": {
     "result": "success",
@@ -70457,6 +71051,12 @@
     "status": 200,
     "timestamp": "2026-08-29T11:12:03.940826+00:00"
   },
+  "https://madagascar.mimusjobs.com/job/superviseur-referent-technique-2/": {
+    "result": "success",
+    "site": "Madagascar",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:27.158584+00:00"
+  },
   "https://madagascar.mimusjobs.com/job/superviseur-referent-technique/": {
     "result": "success",
     "site": "Madagascar",
@@ -70661,6 +71261,12 @@
     "status": 200,
     "timestamp": "2026-11-29T13:32:19.993586+00:00"
   },
+  "https://malawi.mimusjobs.com/job/job-opportunity-available-in-industry-field/": {
+    "result": "success",
+    "site": "Malawi",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:28.336941+00:00"
+  },
   "https://malawi.mimusjobs.com/job/job-opportunity/": {
     "result": "success",
     "site": "Malawi",
@@ -70786,6 +71392,12 @@
     "site": "Malawi",
     "status": 200,
     "timestamp": "2026-11-02T13:51:19.930316+00:00"
+  },
+  "https://malawi.mimusjobs.com/job/professional-video-content-creator-and-editor/": {
+    "result": "success",
+    "site": "Malawi",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:14.936634+00:00"
   },
   "https://malawi.mimusjobs.com/job/professional-video-content-creator/": {
     "result": "success",
@@ -71177,6 +71789,12 @@
     "status": 200,
     "timestamp": "2026-11-12T12:43:06.016041+00:00"
   },
+  "https://malaysia.mimusjobs.com/job/regional-sales-and-business-development-director/": {
+    "result": "success",
+    "site": "Malaysia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:29.520312+00:00"
+  },
   "https://malaysia.mimusjobs.com/job/regional-store-team-leader-klang-valley/": {
     "result": "success",
     "site": "Malaysia",
@@ -71308,6 +71926,12 @@
     "site": "Maldives",
     "status": 200,
     "timestamp": "2026-12-10T21:08:10.195957+00:00"
+  },
+  "https://maldives.mimusjobs.com/job/bilingual-hostess-mandarin-speaker/": {
+    "result": "success",
+    "site": "Maldives",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:30.713449+00:00"
   },
   "https://maldives.mimusjobs.com/job/certified-language-specialist-remote/": {
     "result": "success",
@@ -71968,6 +72592,12 @@
     "site": "Mali",
     "status": 200,
     "timestamp": "2026-12-03T04:03:29.601597+00:00"
+  },
+  "https://mali.mimusjobs.com/job/devenez-ambassadeur-de-la-relation-client-reseau-global-francais-anglais-100-teletravail-3/": {
+    "result": "success",
+    "site": "Mali",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:31.953985+00:00"
   },
   "https://mali.mimusjobs.com/job/devenez-ambassadeur-de-la-relation-client-reseau-global-francais-anglais-100-teletravail/": {
     "result": "success",
@@ -73391,6 +74021,12 @@
     "status": 200,
     "timestamp": "2026-11-20T13:02:48.042886+00:00"
   },
+  "https://malta.mimusjobs.com/job/remote-sensing-scientist-with-security-clearance/": {
+    "result": "success",
+    "site": "Malta",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:33.143833+00:00"
+  },
   "https://malta.mimusjobs.com/job/reset-specialist/": {
     "result": "success",
     "site": "Malta",
@@ -73444,6 +74080,12 @@
     "site": "Malta",
     "status": 200,
     "timestamp": "2026-09-06T08:42:53.307585+00:00"
+  },
+  "https://malta.mimusjobs.com/job/senior-project-manager/": {
+    "result": "success",
+    "site": "Malta",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:22.129618+00:00"
   },
   "https://malta.mimusjobs.com/job/server/": {
     "result": "success",
@@ -74195,6 +74837,12 @@
     "status": 200,
     "timestamp": "2026-09-17T09:37:48.914913+00:00"
   },
+  "https://marshallislands.mimusjobs.com/job/plc-electrician-sr/": {
+    "result": "success",
+    "site": "Marshallislands",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:34.326551+00:00"
+  },
   "https://marshallislands.mimusjobs.com/job/plumber-i/": {
     "result": "success",
     "site": "Marshallislands",
@@ -74903,6 +75551,12 @@
     "status": 200,
     "timestamp": "2026-11-20T13:02:50.257217+00:00"
   },
+  "https://mauritania.mimusjobs.com/job/senior-financial-reporting-analyst/": {
+    "result": "success",
+    "site": "Mauritania",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:35.521327+00:00"
+  },
   "https://mauritania.mimusjobs.com/job/senior-human-resources-coordinator/": {
     "result": "success",
     "site": "Mauritania",
@@ -75088,6 +75742,12 @@
     "site": "Mauritius",
     "status": 200,
     "timestamp": "2026-11-10T13:06:43.771719+00:00"
+  },
+  "https://mauritius.mimusjobs.com/job/human-resources-compensation-and-payroll-coordinator/": {
+    "result": "success",
+    "site": "Mauritius",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:36.705361+00:00"
   },
   "https://mauritius.mimusjobs.com/job/human-resources-payroll-coordinator/": {
     "result": "success",
@@ -75887,6 +76547,12 @@
     "status": 200,
     "timestamp": "2026-09-26T09:41:57.245900+00:00"
   },
+  "https://mexico.mimusjobs.com/job/gestor-de-cobranza-domiciliario/": {
+    "result": "success",
+    "site": "Mexico",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:37.943610+00:00"
+  },
   "https://mexico.mimusjobs.com/job/graphic-designer/": {
     "result": "success",
     "site": "Mexico",
@@ -76607,6 +77273,12 @@
     "status": 200,
     "timestamp": "2026-08-10T09:24:33.511358+00:00"
   },
+  "https://micronesia.mimusjobs.com/job/record-first-person-videos-of-everyday-tasks-bed520e686430c6c/": {
+    "result": "success",
+    "site": "Micronesia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:39.130781+00:00"
+  },
   "https://micronesia.mimusjobs.com/job/reporting-officer-p/": {
     "result": "success",
     "site": "Micronesia",
@@ -77243,6 +77915,12 @@
     "status": 200,
     "timestamp": "2026-09-04T08:48:52.044501+00:00"
   },
+  "https://moldova.mimusjobs.com/job/pin-wang/": {
+    "result": "success",
+    "site": "Moldova",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:40.318639+00:00"
+  },
   "https://moldova.mimusjobs.com/job/platform-engineer-ephemeral-environments/": {
     "result": "success",
     "site": "Moldova",
@@ -77770,6 +78448,12 @@
     "site": "Monaco",
     "status": 200,
     "timestamp": "2026-11-29T13:32:31.543174+00:00"
+  },
+  "https://monaco.mimusjobs.com/job/alternance-negociateurtrice-commerciale-h-f/": {
+    "result": "success",
+    "site": "Monaco",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:41.544456+00:00"
   },
   "https://monaco.mimusjobs.com/job/alternance-office-manager-h-f/": {
     "result": "success",
@@ -78785,6 +79469,12 @@
     "status": 200,
     "timestamp": "2026-11-09T13:25:08.182501+00:00"
   },
+  "https://mongolia.mimusjobs.com/job/senior-manager-of-product-development/": {
+    "result": "success",
+    "site": "Mongolia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:42.732451+00:00"
+  },
   "https://mongolia.mimusjobs.com/job/senior-manager-product-development/": {
     "result": "success",
     "site": "Mongolia",
@@ -79192,6 +79882,12 @@
     "site": "Morocco",
     "status": 200,
     "timestamp": "2026-11-18T13:14:08.478008+00:00"
+  },
+  "https://morocco.mimusjobs.com/job/office-manager/": {
+    "result": "success",
+    "site": "Morocco",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:43.969969+00:00"
   },
   "https://morocco.mimusjobs.com/job/operations-intern/": {
     "result": "success",
@@ -79624,6 +80320,12 @@
     "site": "Mozambique",
     "status": 200,
     "timestamp": "2026-11-30T15:22:41.447743+00:00"
+  },
+  "https://mozambique.mimusjobs.com/job/oficial-de-compensacao-m-f-5/": {
+    "result": "success",
+    "site": "Mozambique",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:45.153195+00:00"
   },
   "https://mozambique.mimusjobs.com/job/oficial-de-compensacao-m-f/": {
     "result": "success",
@@ -80165,6 +80867,12 @@
     "status": 200,
     "timestamp": "2026-11-28T13:22:57.649713+00:00"
   },
+  "https://myanmar.mimusjobs.com/job/sustainability-and-livelihood-development-expert/": {
+    "result": "success",
+    "site": "Myanmar",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:46.337290+00:00"
+  },
   "https://myanmar.mimusjobs.com/job/team-leader/": {
     "result": "success",
     "site": "Myanmar",
@@ -80237,6 +80945,12 @@
     "status": 200,
     "timestamp": "2026-10-31T11:37:35.341120+00:00"
   },
+  "https://namibia.mimusjobs.com/job/customer-rewards-manager/": {
+    "result": "success",
+    "site": "Namibia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:13.748796+00:00"
+  },
   "https://namibia.mimusjobs.com/job/director-of-operational-excellence/": {
     "result": "success",
     "site": "Namibia",
@@ -80302,6 +81016,12 @@
     "site": "Namibia",
     "status": 200,
     "timestamp": "2026-07-19T11:06:23.148213+00:00"
+  },
+  "https://namibia.mimusjobs.com/job/head-of-department-mining-operations/": {
+    "result": "success",
+    "site": "Namibia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:47.522219+00:00"
   },
   "https://namibia.mimusjobs.com/job/healthcare-practice-operations-administrator/": {
     "result": "success",
@@ -80716,6 +81436,12 @@
     "site": "Nepal",
     "status": 200,
     "timestamp": "2026-10-10T11:09:44.135512+00:00"
+  },
+  "https://nepal.mimusjobs.com/job/feasibility-study-and-community-needs-assessment-for-ghyanglek-rural-municipalit/": {
+    "result": "success",
+    "site": "Nepal",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:48.709964+00:00"
   },
   "https://nepal.mimusjobs.com/job/feasibility-study-and-needs-assessment-consultant-for-rural-municipalities-in-ne/": {
     "result": "success",
@@ -81154,6 +81880,12 @@
     "site": "Netherlands",
     "status": 200,
     "timestamp": "2026-07-31T12:11:12.361319+00:00"
+  },
+  "https://netherlands.mimusjobs.com/job/assembly-specialist-ref-2496/": {
+    "result": "success",
+    "site": "Netherlands",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:49.916487+00:00"
   },
   "https://netherlands.mimusjobs.com/job/assistant-store-manager/": {
     "result": "success",
@@ -83441,6 +84173,12 @@
     "status": 200,
     "timestamp": "2026-09-16T09:28:29.527894+00:00"
   },
+  "https://nicaragua.mimusjobs.com/job/veterinary-delegate/": {
+    "result": "success",
+    "site": "Nicaragua",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:51.106248+00:00"
+  },
   "https://nicaragua.mimusjobs.com/job/virtual-executive-assistant-remote/": {
     "result": "success",
     "site": "Nicaragua",
@@ -84095,6 +84833,12 @@
     "status": 200,
     "timestamp": "2026-08-31T10:56:50.060182+00:00"
   },
+  "https://niger.mimusjobs.com/job/junior-construction-project-manager-graduating-2025/": {
+    "result": "success",
+    "site": "Niger",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:52.290838+00:00"
+  },
   "https://niger.mimusjobs.com/job/junior-construction-project-manager-new-grad-2025/": {
     "result": "success",
     "site": "Niger",
@@ -84581,6 +85325,12 @@
     "status": 200,
     "timestamp": "2026-07-19T11:05:51.649935+00:00"
   },
+  "https://nigeria.mimusjobs.com/job/licensed-nurse-in-dialysis-care/": {
+    "result": "success",
+    "site": "Nigeria",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:53.478265+00:00"
+  },
   "https://nigeria.mimusjobs.com/job/licensed-nurse-specializing-in-aesthetic-treatments/": {
     "result": "success",
     "site": "Nigeria",
@@ -84850,6 +85600,12 @@
     "site": "Norway",
     "status": 200,
     "timestamp": "2026-09-29T10:56:26.967655+00:00"
+  },
+  "https://norway.mimusjobs.com/job/content-marketing-manager/": {
+    "result": "success",
+    "site": "Norway",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:54.663530+00:00"
   },
   "https://norway.mimusjobs.com/job/controller/": {
     "result": "success",
@@ -85847,6 +86603,12 @@
     "status": 200,
     "timestamp": "2026-11-05T16:06:14.642482+00:00"
   },
+  "https://oman.mimusjobs.com/job/construction-project-manager-design-focus-oman/": {
+    "result": "success",
+    "site": "Oman",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:55.900428+00:00"
+  },
   "https://oman.mimusjobs.com/job/database-administrator-sql-management/": {
     "result": "success",
     "site": "Oman",
@@ -86375,6 +87137,12 @@
     "status": 200,
     "timestamp": "2026-10-02T11:07:23.575969+00:00"
   },
+  "https://pakistan.mimusjobs.com/job/country-operations-manager-tech-saas/": {
+    "result": "success",
+    "site": "Pakistan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:57.083686+00:00"
+  },
   "https://pakistan.mimusjobs.com/job/country-product-owner-deposits-cvp-neo-biz-mbp-retail-banking-group/": {
     "result": "success",
     "site": "Pakistan",
@@ -86560,6 +87328,12 @@
     "site": "Pakistan",
     "status": 200,
     "timestamp": "2026-11-25T14:28:33.373481+00:00"
+  },
+  "https://pakistan.mimusjobs.com/job/honey-filtration-plant-operator-tj-1860403/": {
+    "result": "success",
+    "site": "Pakistan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:23.316964+00:00"
   },
   "https://pakistan.mimusjobs.com/job/humanitarian-specialist/": {
     "result": "success",
@@ -87209,6 +87983,12 @@
     "status": 200,
     "timestamp": "2026-09-08T08:59:16.371090+00:00"
   },
+  "https://palau.mimusjobs.com/job/inside-sales-representative-e8c9de89154415c5/": {
+    "result": "success",
+    "site": "Palau",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:20.939052+00:00"
+  },
   "https://palau.mimusjobs.com/job/inside-sales-specialist/": {
     "result": "success",
     "site": "Palau",
@@ -87298,6 +88078,12 @@
     "site": "Palau",
     "status": 200,
     "timestamp": "2026-12-08T16:21:20.171957+00:00"
+  },
+  "https://palau.mimusjobs.com/job/repartidor-profesional-5bbb6c3442f73c32/": {
+    "result": "success",
+    "site": "Palau",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:58.274755+00:00"
   },
   "https://palau.mimusjobs.com/job/repartidor-profesional/": {
     "result": "success",
@@ -88163,6 +88949,12 @@
     "status": 200,
     "timestamp": "2026-09-10T08:58:22.233153+00:00"
   },
+  "https://panama.mimusjobs.com/job/senior-qa-engineer-e-commerce/": {
+    "result": "success",
+    "site": "Panama",
+    "status": 200,
+    "timestamp": "2026-12-11T21:52:59.458950+00:00"
+  },
   "https://panama.mimusjobs.com/job/senior-technical-support-engineer-upto-50k-yr/": {
     "result": "success",
     "site": "Panama",
@@ -88805,6 +89597,12 @@
     "status": 200,
     "timestamp": "2026-07-30T11:50:20.524830+00:00"
   },
+  "https://papuanewguinea.mimusjobs.com/job/leiter-in-baudokumentation-archiv/": {
+    "result": "success",
+    "site": "Papuanewguinea",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:00.646033+00:00"
+  },
   "https://papuanewguinea.mimusjobs.com/job/leiterin-bauinspektorat/": {
     "result": "success",
     "site": "Papuanewguinea",
@@ -88822,6 +89620,12 @@
     "site": "Papuanewguinea",
     "status": 200,
     "timestamp": "2026-08-19T05:38:03.193384+00:00"
+  },
+  "https://papuanewguinea.mimusjobs.com/job/maintenence-electrician/": {
+    "result": "success",
+    "site": "Papuanewguinea",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:05.310329+00:00"
   },
   "https://papuanewguinea.mimusjobs.com/job/making-cyanotypes-with-joseph-allen/": {
     "result": "success",
@@ -89266,6 +90070,12 @@
     "site": "Papuanewguinea",
     "status": 200,
     "timestamp": "2026-11-15T12:17:25.391182+00:00"
+  },
+  "https://paraguay.mimusjobs.com/job/administrador-de-empresas/": {
+    "result": "success",
+    "site": "Paraguay",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:01.888934+00:00"
   },
   "https://paraguay.mimusjobs.com/job/agente-customer-success-senior/": {
     "result": "success",
@@ -90809,6 +91619,12 @@
     "status": 200,
     "timestamp": "2026-08-13T09:13:46.505724+00:00"
   },
+  "https://peru.mimusjobs.com/job/operadores-de-linea-amarilla-puno-20x10/": {
+    "result": "success",
+    "site": "Peru",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:03.074089+00:00"
+  },
   "https://peru.mimusjobs.com/job/operario-de-limpieza-cercado-de-lima-gratificacion-cts-vacaciones-etc/": {
     "result": "success",
     "site": "Peru",
@@ -91217,6 +92033,12 @@
     "status": 200,
     "timestamp": "2026-10-02T11:07:29.191408+00:00"
   },
+  "https://philippines.mimusjobs.com/job/financial-account-liaison-officer/": {
+    "result": "success",
+    "site": "Philippines",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:04.264581+00:00"
+  },
   "https://philippines.mimusjobs.com/job/financial-data-analysis-specialist/": {
     "result": "success",
     "site": "Philippines",
@@ -91594,6 +92416,12 @@
     "site": "Poland",
     "status": 200,
     "timestamp": "2026-12-10T21:08:41.390565+00:00"
+  },
+  "https://poland.mimusjobs.com/job/collections-specialist-with-lithuanian/": {
+    "result": "success",
+    "site": "Poland",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:05.452236+00:00"
   },
   "https://poland.mimusjobs.com/job/content-editor/": {
     "result": "success",
@@ -93347,6 +94175,12 @@
     "status": 200,
     "timestamp": "2026-08-27T15:21:42.978036+00:00"
   },
+  "https://portugal.mimusjobs.com/job/sdg-multilateral-funded-project-bidding-specialist-f-m-d/": {
+    "result": "success",
+    "site": "Portugal",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:06.639533+00:00"
+  },
   "https://portugal.mimusjobs.com/job/seeq-platform-owner/": {
     "result": "success",
     "site": "Portugal",
@@ -93760,6 +94594,12 @@
     "site": "Qatar",
     "status": 200,
     "timestamp": "2026-10-01T11:16:26.209846+00:00"
+  },
+  "https://qatar.mimusjobs.com/job/professional-fb-greeting-host/": {
+    "result": "success",
+    "site": "Qatar",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:07.875817+00:00"
   },
   "https://qatar.mimusjobs.com/job/professional-food-service-attendant/": {
     "result": "success",
@@ -94216,6 +95056,12 @@
     "site": "Romania",
     "status": 200,
     "timestamp": "2026-08-12T09:10:11.122660+00:00"
+  },
+  "https://romania.mimusjobs.com/job/customer-service-team-lead-with-french/": {
+    "result": "success",
+    "site": "Romania",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:09.058413+00:00"
   },
   "https://romania.mimusjobs.com/job/customer-success-manager/": {
     "result": "success",
@@ -95291,6 +96137,12 @@
     "status": 200,
     "timestamp": "2026-10-07T11:36:29.060782+00:00"
   },
+  "https://russia.mimusjobs.com/job/designproduct-designer-l2-senior-enterprise-products/": {
+    "result": "success",
+    "site": "Russia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:10.245900+00:00"
+  },
   "https://russia.mimusjobs.com/job/digital-marketing-intern/": {
     "result": "success",
     "site": "Russia",
@@ -96251,6 +97103,12 @@
     "status": 200,
     "timestamp": "2026-09-20T09:24:44.346422+00:00"
   },
+  "https://rwanda.mimusjobs.com/job/government-data-analysis-remedial-learning-consultant/": {
+    "result": "success",
+    "site": "Rwanda",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:11.452687+00:00"
+  },
   "https://rwanda.mimusjobs.com/job/hotel-housekeeping-fb-support-specialist/": {
     "result": "success",
     "site": "Rwanda",
@@ -96844,6 +97702,12 @@
     "site": "Rwanda",
     "status": 200,
     "timestamp": "2026-11-14T11:44:03.061993+00:00"
+  },
+  "https://rwanda.mimusjobs.com/job/senior-software-engineer-ai-solutions-typescript-specialist/": {
+    "result": "success",
+    "site": "Rwanda",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:19.748124+00:00"
   },
   "https://rwanda.mimusjobs.com/job/senior-software-engineer-typescript-with-ai-expertise/": {
     "result": "success",
@@ -98639,6 +99503,12 @@
     "status": 200,
     "timestamp": "2026-10-13T12:35:44.256338+00:00"
   },
+  "https://sanmarino.mimusjobs.com/job/senior-editor/": {
+    "result": "success",
+    "site": "Sanmarino",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:12.639107+00:00"
+  },
   "https://sanmarino.mimusjobs.com/job/senior-manager-finance/": {
     "result": "success",
     "site": "Sanmarino",
@@ -99299,6 +100169,12 @@
     "status": 200,
     "timestamp": "2026-11-07T11:41:54.899040+00:00"
   },
+  "https://saudiarabia.mimusjobs.com/job/sales-engineer/": {
+    "result": "success",
+    "site": "Saudiarabia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:13.863812+00:00"
+  },
   "https://saudiarabia.mimusjobs.com/job/senior-accountant-general-ledger-fixed-assets/": {
     "result": "success",
     "site": "Saudiarabia",
@@ -99748,6 +100624,12 @@
     "site": "Senegal",
     "status": 200,
     "timestamp": "2026-12-10T21:08:51.784287+00:00"
+  },
+  "https://senegal.mimusjobs.com/job/referent-logistique-desk-3-siege-dakar-h-f/": {
+    "result": "success",
+    "site": "Senegal",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:15.057964+00:00"
   },
   "https://senegal.mimusjobs.com/job/rejoignez-lelite-du-support-client-bilingue-francais-anglais-100-teletravail/": {
     "result": "success",
@@ -100763,6 +101645,12 @@
     "status": 200,
     "timestamp": "2026-09-05T08:27:52.709032+00:00"
   },
+  "https://serbia.mimusjobs.com/job/senior-software-engineer-database-connectors/": {
+    "result": "success",
+    "site": "Serbia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:16.222831+00:00"
+  },
   "https://serbia.mimusjobs.com/job/senior-software-engineer-java-remote-work-ref293726/": {
     "result": "success",
     "site": "Serbia",
@@ -101122,6 +102010,12 @@
     "site": "Seychelles",
     "status": 200,
     "timestamp": "2026-11-06T12:50:02.961995+00:00"
+  },
+  "https://seychelles.mimusjobs.com/job/marine-machinery-systems-technician/": {
+    "result": "success",
+    "site": "Seychelles",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:17.405996+00:00"
   },
   "https://seychelles.mimusjobs.com/job/marine-systems-maintenance-technician/": {
     "result": "success",
@@ -101615,6 +102509,12 @@
     "status": 200,
     "timestamp": "2026-11-25T14:28:53.111439+00:00"
   },
+  "https://sierraleone.mimusjobs.com/job/senior-financial-management-specialist/": {
+    "result": "success",
+    "site": "Sierraleone",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:08.942251+00:00"
+  },
   "https://sierraleone.mimusjobs.com/job/senior-financial-management-strategy-specialist/": {
     "result": "success",
     "site": "Sierraleone",
@@ -101650,6 +102550,12 @@
     "site": "Sierraleone",
     "status": 200,
     "timestamp": "2026-11-01T12:33:51.654134+00:00"
+  },
+  "https://sierraleone.mimusjobs.com/job/skilled-craftsman-in-woodworking-and-construction/": {
+    "result": "success",
+    "site": "Sierraleone",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:18.598536+00:00"
   },
   "https://sierraleone.mimusjobs.com/job/skilled-craftsman-in-woodworking/": {
     "result": "success",
@@ -101932,6 +102838,12 @@
     "site": "Singapore",
     "status": 200,
     "timestamp": "2026-11-18T13:13:19.602322+00:00"
+  },
+  "https://singapore.mimusjobs.com/job/pov-you-found-a-job-that-isnt-boring/": {
+    "result": "success",
+    "site": "Singapore",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:19.833385+00:00"
   },
   "https://singapore.mimusjobs.com/job/private-household-chef-non-residential/": {
     "result": "success",
@@ -102484,6 +103396,12 @@
     "site": "Slovakia",
     "status": 200,
     "timestamp": "2026-12-06T13:40:03.065651+00:00"
+  },
+  "https://slovakia.mimusjobs.com/job/meu-lease-accounting-senior-analyst-m-f/": {
+    "result": "success",
+    "site": "Slovakia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:21.031419+00:00"
   },
   "https://slovakia.mimusjobs.com/job/mortgage-underwriter-freelance-ai-trainer/": {
     "result": "success",
@@ -103258,6 +104176,12 @@
     "site": "Slovenia",
     "status": 200,
     "timestamp": "2026-08-16T05:27:03.812245+00:00"
+  },
+  "https://slovenia.mimusjobs.com/job/freelance-linguists-slovenian-native-speakers-marketing-domain/": {
+    "result": "success",
+    "site": "Slovenia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:22.228644+00:00"
   },
   "https://slovenia.mimusjobs.com/job/freelance-patent-linguists-english-into-slovenian-biology/": {
     "result": "success",
@@ -104092,6 +105016,12 @@
     "site": "Solomonislands",
     "status": 200,
     "timestamp": "2026-07-21T11:41:16.764637+00:00"
+  },
+  "https://solomonislands.mimusjobs.com/job/programme-assistant-3fff17efdc9e9e4f/": {
+    "result": "success",
+    "site": "Solomonislands",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:23.463165+00:00"
   },
   "https://solomonislands.mimusjobs.com/job/programme-specialist-planet-open-to-internal-and-external-applicants/": {
     "result": "success",
@@ -105059,6 +105989,12 @@
     "status": 200,
     "timestamp": "2026-10-09T11:55:25.960760+00:00"
   },
+  "https://southafrica.mimusjobs.com/job/fixed-term-service-consultant-johannesburg/": {
+    "result": "success",
+    "site": "Southafrica",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:24.708495+00:00"
+  },
   "https://southafrica.mimusjobs.com/job/grain-field-poultry-processing-line-operator/": {
     "result": "success",
     "site": "Southafrica",
@@ -105670,6 +106606,12 @@
     "site": "Southkorea",
     "status": 200,
     "timestamp": "2026-11-18T13:13:25.244662+00:00"
+  },
+  "https://southkorea.mimusjobs.com/job/vmd-specialist/": {
+    "result": "success",
+    "site": "Southkorea",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:25.890669+00:00"
   },
   "https://southsudan.mimusjobs.com/job/accountant/": {
     "result": "success",
@@ -106661,6 +107603,12 @@
     "status": 200,
     "timestamp": "2026-11-06T12:50:14.417841+00:00"
   },
+  "https://spain.mimusjobs.com/job/gerocultora/": {
+    "result": "success",
+    "site": "Spain",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:27.074409+00:00"
+  },
   "https://spain.mimusjobs.com/job/gestor-junior/": {
     "result": "success",
     "site": "Spain",
@@ -107567,6 +108515,12 @@
     "status": 200,
     "timestamp": "2026-10-10T11:10:23.668654+00:00"
   },
+  "https://srilanka.mimusjobs.com/job/transfer-pricing-associate-manager/": {
+    "result": "success",
+    "site": "Srilanka",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:28.257976+00:00"
+  },
   "https://srilanka.mimusjobs.com/job/uk-islamic-ngo-program-coordinator-uk-hours/": {
     "result": "success",
     "site": "Srilanka",
@@ -107903,6 +108857,12 @@
     "status": 200,
     "timestamp": "2026-08-13T09:14:20.067356+00:00"
   },
+  "https://sudan.mimusjobs.com/job/grants-and-compliance-officer-sudanese-nationals-only-4f6b80460824bbd5/": {
+    "result": "success",
+    "site": "Sudan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:29.295100+00:00"
+  },
   "https://sudan.mimusjobs.com/job/home-health-aide/": {
     "result": "success",
     "site": "Sudan",
@@ -108076,6 +109036,12 @@
     "site": "Sudan",
     "status": 200,
     "timestamp": "2026-09-18T09:04:25.208228+00:00"
+  },
+  "https://sudan.mimusjobs.com/job/partnerships-specialist-1d9322bf1de0082e/": {
+    "result": "success",
+    "site": "Sudan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:29.449493+00:00"
   },
   "https://sudan.mimusjobs.com/job/people-and-culture-director/": {
     "result": "success",
@@ -108538,6 +109504,12 @@
     "site": "Suriname",
     "status": 200,
     "timestamp": "2026-09-28T11:08:53.158344+00:00"
+  },
+  "https://suriname.mimusjobs.com/job/equipment-operator/": {
+    "result": "success",
+    "site": "Suriname",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:30.694284+00:00"
   },
   "https://suriname.mimusjobs.com/job/especialista-en-mercadeo-digital-bilingue/": {
     "result": "success",
@@ -109174,6 +110146,12 @@
     "site": "Switzerland",
     "status": 200,
     "timestamp": "2026-08-22T04:54:24.494190+00:00"
+  },
+  "https://switzerland.mimusjobs.com/job/assc-2/": {
+    "result": "success",
+    "site": "Switzerland",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:31.886992+00:00"
   },
   "https://switzerland.mimusjobs.com/job/assc/": {
     "result": "success",
@@ -110351,6 +111329,12 @@
     "status": 200,
     "timestamp": "2026-09-22T09:24:51.692607+00:00"
   },
+  "https://syria.mimusjobs.com/job/copywriter/": {
+    "result": "success",
+    "site": "Syria",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:33.071112+00:00"
+  },
   "https://syria.mimusjobs.com/job/country-supply-chain-operations-manager/": {
     "result": "success",
     "site": "Syria",
@@ -110830,6 +111814,12 @@
     "site": "Syria",
     "status": 200,
     "timestamp": "2026-08-10T09:25:07.890431+00:00"
+  },
+  "https://syria.mimusjobs.com/job/senior-digital-designer/": {
+    "result": "success",
+    "site": "Syria",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:24.555294+00:00"
   },
   "https://syria.mimusjobs.com/job/senior-environmental-engineer/": {
     "result": "success",
@@ -111911,6 +112901,12 @@
     "status": 200,
     "timestamp": "2026-09-08T09:00:06.133116+00:00"
   },
+  "https://taiwan.mimusjobs.com/job/senior-revenue-accounting-specialist/": {
+    "result": "success",
+    "site": "Taiwan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:34.261132+00:00"
+  },
   "https://taiwan.mimusjobs.com/job/senior-sales-account-manager/": {
     "result": "success",
     "site": "Taiwan",
@@ -112054,6 +113050,12 @@
     "site": "Tajikistan",
     "status": 200,
     "timestamp": "2026-11-27T14:06:06.383611+00:00"
+  },
+  "https://tajikistan.mimusjobs.com/job/04-09-2024/": {
+    "result": "success",
+    "site": "Tajikistan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:26.908879+00:00"
   },
   "https://tajikistan.mimusjobs.com/job/05-02-2026/": {
     "result": "success",
@@ -112318,6 +113320,12 @@
     "site": "Tajikistan",
     "status": 200,
     "timestamp": "2026-09-29T10:55:50.347170+00:00"
+  },
+  "https://tajikistan.mimusjobs.com/job/22-02-2024/": {
+    "result": "success",
+    "site": "Tajikistan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:35.454821+00:00"
   },
   "https://tajikistan.mimusjobs.com/job/22-06-2026/": {
     "result": "success",
@@ -113213,6 +114221,12 @@
     "status": 200,
     "timestamp": "2026-11-18T13:14:24.363233+00:00"
   },
+  "https://tanzania.mimusjobs.com/job/plant-medical-doctor/": {
+    "result": "success",
+    "site": "Tanzania",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:36.691576+00:00"
+  },
   "https://tanzania.mimusjobs.com/job/private-sector-partnerships-specialist/": {
     "result": "success",
     "site": "Tanzania",
@@ -113296,6 +114310,12 @@
     "site": "Tanzania",
     "status": 200,
     "timestamp": "2026-10-08T11:59:15.134424+00:00"
+  },
+  "https://tanzania.mimusjobs.com/job/safety-and-protection-specialist/": {
+    "result": "success",
+    "site": "Tanzania",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:17.322426+00:00"
   },
   "https://tanzania.mimusjobs.com/job/senior-collateral-management-specialist/": {
     "result": "success",
@@ -113837,6 +114857,12 @@
     "status": 200,
     "timestamp": "2026-12-01T22:46:45.223822+00:00"
   },
+  "https://thailand.mimusjobs.com/job/vice-president-of-data-center-operations/": {
+    "result": "success",
+    "site": "Thailand",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:37.879327+00:00"
+  },
   "https://timorleste.mimusjobs.com/job/accountant/": {
     "result": "success",
     "site": "Timorleste",
@@ -114118,6 +115144,12 @@
     "site": "Timorleste",
     "status": 200,
     "timestamp": "2026-09-27T10:18:03.274276+00:00"
+  },
+  "https://timorleste.mimusjobs.com/job/graduate-civil-engineer/": {
+    "result": "success",
+    "site": "Timorleste",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:39.063616+00:00"
   },
   "https://timorleste.mimusjobs.com/job/hat-tricks/": {
     "result": "success",
@@ -114754,6 +115786,12 @@
     "site": "Togo",
     "status": 200,
     "timestamp": "2026-09-29T10:55:52.560990+00:00"
+  },
+  "https://togo.mimusjobs.com/job/apporteur-d-affaires/": {
+    "result": "success",
+    "site": "Togo",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:40.248486+00:00"
   },
   "https://togo.mimusjobs.com/job/apporteur-daffaires/": {
     "result": "success",
@@ -116153,6 +117191,12 @@
     "status": 200,
     "timestamp": "2026-10-02T11:08:03.987931+00:00"
   },
+  "https://trinidadandtobago.mimusjobs.com/job/inspector/": {
+    "result": "success",
+    "site": "Trinidadandtobago",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:41.436154+00:00"
+  },
   "https://trinidadandtobago.mimusjobs.com/job/insurance-sales-representative/": {
     "result": "success",
     "site": "Trinidadandtobago",
@@ -117401,6 +118445,12 @@
     "status": 200,
     "timestamp": "2026-08-26T04:59:20.643206+00:00"
   },
+  "https://tunisia.mimusjobs.com/job/senior-accreditation-and-excellence-center-specialist/": {
+    "result": "success",
+    "site": "Tunisia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:42.670563+00:00"
+  },
   "https://tunisia.mimusjobs.com/job/senior-backend-technology-lead/": {
     "result": "success",
     "site": "Tunisia",
@@ -117880,6 +118930,12 @@
     "site": "Turkey",
     "status": 200,
     "timestamp": "2026-11-23T14:32:47.007669+00:00"
+  },
+  "https://turkey.mimusjobs.com/job/professional-presentation-designer-freelance/": {
+    "result": "success",
+    "site": "Turkey",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:43.859070+00:00"
   },
   "https://turkey.mimusjobs.com/job/professional-remote-translator-95-hr/": {
     "result": "success",
@@ -119003,6 +120059,12 @@
     "status": 200,
     "timestamp": "2026-11-17T13:22:13.229081+00:00"
   },
+  "https://tuvalu.mimusjobs.com/job/mechanical-engineering-professor-remote/": {
+    "result": "success",
+    "site": "Tuvalu",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:45.029787+00:00"
+  },
   "https://tuvalu.mimusjobs.com/job/model-remote/": {
     "result": "success",
     "site": "Tuvalu",
@@ -119170,6 +120232,12 @@
     "site": "Tuvalu",
     "status": 200,
     "timestamp": "2026-08-23T04:56:11.769611+00:00"
+  },
+  "https://tuvalu.mimusjobs.com/job/software-engineer-remote/": {
+    "result": "success",
+    "site": "Tuvalu",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:12.563150+00:00"
   },
   "https://tuvalu.mimusjobs.com/job/software-engineer/": {
     "result": "success",
@@ -119609,6 +120677,12 @@
     "status": 200,
     "timestamp": "2026-10-09T11:56:13.335161+00:00"
   },
+  "https://uae.mimusjobs.com/job/simulator-pilot-uae-national-only/": {
+    "result": "success",
+    "site": "Uae",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:46.218785+00:00"
+  },
   "https://uae.mimusjobs.com/job/staff-nurse-obgyn-ward/": {
     "result": "success",
     "site": "Uae",
@@ -119818,6 +120892,12 @@
     "site": "Uganda",
     "status": 200,
     "timestamp": "2026-10-10T11:11:02.053869+00:00"
+  },
+  "https://uganda.mimusjobs.com/job/director-of-production-operations/": {
+    "result": "success",
+    "site": "Uganda",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:47.371968+00:00"
   },
   "https://uganda.mimusjobs.com/job/director-of-regional-sales-operations/": {
     "result": "success",
@@ -120544,6 +121624,12 @@
     "site": "Ukraine",
     "status": 200,
     "timestamp": "2026-11-13T12:22:11.465119+00:00"
+  },
+  "https://ukraine.mimusjobs.com/job/it-finance-manager/": {
+    "result": "success",
+    "site": "Ukraine",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:48.611950+00:00"
   },
   "https://ukraine.mimusjobs.com/job/javascript-software-developer-remote-work-ref296729/": {
     "result": "success",
@@ -121432,6 +122518,12 @@
     "site": "Uruguay",
     "status": 200,
     "timestamp": "2026-11-18T13:13:47.899698+00:00"
+  },
+  "https://uruguay.mimusjobs.com/job/desarrollo-de-productos/": {
+    "result": "success",
+    "site": "Uruguay",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:49.803502+00:00"
   },
   "https://uruguay.mimusjobs.com/job/directora-tecnica-para-equipo-femenino-amateur/": {
     "result": "success",
@@ -122507,6 +123599,12 @@
     "status": 200,
     "timestamp": "2026-08-22T04:54:22.337879+00:00"
   },
+  "https://usa.mimusjobs.com/job/head-of-program-management/": {
+    "result": "success",
+    "site": "Usa",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:50.989232+00:00"
+  },
   "https://usa.mimusjobs.com/job/helpdesk-support-technician/": {
     "result": "success",
     "site": "Usa",
@@ -123490,6 +124588,12 @@
     "site": "Uzbekistan",
     "status": 200,
     "timestamp": "2026-07-31T12:10:59.476862+00:00"
+  },
+  "https://uzbekistan.mimusjobs.com/job/logistic-specialist/": {
+    "result": "success",
+    "site": "Uzbekistan",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:52.177635+00:00"
   },
   "https://uzbekistan.mimusjobs.com/job/logistics-procurement-lead-energy-epc-projects-uzbekistan/": {
     "result": "success",
@@ -124763,6 +125867,12 @@
     "status": 200,
     "timestamp": "2026-11-08T11:51:07.913883+00:00"
   },
+  "https://venezuela.mimusjobs.com/job/nadeja-adams/": {
+    "result": "success",
+    "site": "Venezuela",
+    "status": 200,
+    "timestamp": "2026-12-11T21:54:18.560563+00:00"
+  },
   "https://venezuela.mimusjobs.com/job/node-js-developer-remote/": {
     "result": "success",
     "site": "Venezuela",
@@ -124954,6 +126064,12 @@
     "site": "Venezuela",
     "status": 200,
     "timestamp": "2026-12-07T15:36:15.371447+00:00"
+  },
+  "https://venezuela.mimusjobs.com/job/representante-ventas-puerto-cabello-moron/": {
+    "result": "success",
+    "site": "Venezuela",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:53.361725+00:00"
   },
   "https://venezuela.mimusjobs.com/job/representante-ventas-zona-higuerote/": {
     "result": "success",
@@ -125308,6 +126424,12 @@
     "site": "Vietnam",
     "status": 200,
     "timestamp": "2026-11-28T13:24:21.325389+00:00"
+  },
+  "https://vietnam.mimusjobs.com/job/fwa-tender-for-beverage-and-processed-food-supply/": {
+    "result": "success",
+    "site": "Vietnam",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:54.600540+00:00"
   },
   "https://vietnam.mimusjobs.com/job/global-human-resources-talent-development-manager/": {
     "result": "success",
@@ -126311,6 +127433,12 @@
     "status": 200,
     "timestamp": "2026-08-27T15:21:07.716843+00:00"
   },
+  "https://yemen.mimusjobs.com/job/multisectoral-project-manager/": {
+    "result": "success",
+    "site": "Yemen",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:55.764015+00:00"
+  },
   "https://yemen.mimusjobs.com/job/nabidka-volneho-sluzebniho-mista-oddeleni-praha-rada/": {
     "result": "success",
     "site": "Yemen",
@@ -126652,6 +127780,12 @@
     "site": "Zambia",
     "status": 200,
     "timestamp": "2026-11-07T11:42:38.959341+00:00"
+  },
+  "https://zambia.mimusjobs.com/job/marketing-support-associate-at-zambia-national-commercial-bank-plc/": {
+    "result": "success",
+    "site": "Zambia",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:56.952896+00:00"
   },
   "https://zambia.mimusjobs.com/job/marketing-support-associate-zambia-national-commercial-bank/": {
     "result": "success",
@@ -127264,6 +128398,12 @@
     "site": "Zimbabwe",
     "status": 200,
     "timestamp": "2026-07-24T11:35:01.287280+00:00"
+  },
+  "https://zimbabwe.mimusjobs.com/job/excel-specialist/": {
+    "result": "success",
+    "site": "Zimbabwe",
+    "status": 200,
+    "timestamp": "2026-12-11T21:53:58.142484+00:00"
   },
   "https://zimbabwe.mimusjobs.com/job/executive-assistant-to-the-group-chief-executive-officer/": {
     "result": "success",
