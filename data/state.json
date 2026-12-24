@@ -2237,11 +2237,29 @@
     "status": 200,
     "timestamp": "2026-10-03T10:58:20.039633+00:00"
   },
+  "https://algeria.mimusjobs.com/job/agent-commercial/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:32.886782+00:00"
+  },
   "https://algeria.mimusjobs.com/job/agent-comptable-f-h-institut-francais-dalgerie-alger/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-11-06T12:50:51.078542+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/agent-de-support-operationnel-m-f-d-2-ans-dexperience-maximum-en-relation-client-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:12.250247+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/agent-de-support-operationnel-m-f-d-2-ans-dexperience-maximum-en-relation-client/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:57.626674+00:00"
   },
   "https://algeria.mimusjobs.com/job/agent-dentretien-femme-5/": {
     "result": "success",
@@ -2249,11 +2267,89 @@
     "status": 200,
     "timestamp": "2026-07-19T11:05:28.854172+00:00"
   },
+  "https://algeria.mimusjobs.com/job/agent-dentretien-femme/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:44.855787+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ai-quality-assurance-analyst-arabic-remote/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:06.578008+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ai-quality-assurance-analyst-arabic/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:50.310586+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ai-trainer-french-speaking-freelance-manufacturing-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:40.420822+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ai-trainer-french-speaking-insurance-specialist-freelance/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:11.481161+00:00"
+  },
   "https://algeria.mimusjobs.com/job/ai-training-specialist-in-arabic/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-10-06T12:18:08.770402+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ai-transformation-senior-consultant/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:22.284441+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/aide-charge-dassistance-saisonnier-cdd-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:00.453032+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/aide-charge-dassistance-saisonnier-cdd/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:59.417077+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/analyste-des-systemes-informatiques-it-systems-analyst/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:17.085328+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/analyste-financier/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:17.005070+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/arabic-ai-training-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:34.544961+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/architecte-designer-chef-datelier-de-mobilier-sur-mesure-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:54.554836+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/architecte-designer-chef-datelier-de-mobilier-sur-mesure/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:01.585263+00:00"
   },
   "https://algeria.mimusjobs.com/job/architecte-dinterieur/": {
     "result": "success",
@@ -2261,11 +2357,29 @@
     "status": 200,
     "timestamp": "2026-11-26T14:09:44.948202+00:00"
   },
+  "https://algeria.mimusjobs.com/job/architecte/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:23.053908+00:00"
+  },
   "https://algeria.mimusjobs.com/job/assistant-store-manager-at-banter-by-piercing-pagoda-arbor-place/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-07-19T11:03:02.287422+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/backend-engineer-algeria/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:51.541045+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/bilingual-customer-support-representative-french/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:30.758312+00:00"
   },
   "https://algeria.mimusjobs.com/job/bilingual-customer-support-representative-in-french-remote/": {
     "result": "success",
@@ -2291,17 +2405,77 @@
     "status": 200,
     "timestamp": "2026-12-18T11:01:27.081000+00:00"
   },
+  "https://algeria.mimusjobs.com/job/bilingual-french-customer-support-representative/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:33.953658+00:00"
+  },
   "https://algeria.mimusjobs.com/job/bilingual-french-customer-support-specialist-remote/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-12-14T21:42:59.536830+00:00"
   },
+  "https://algeria.mimusjobs.com/job/bilingual-french-english-remote-customer-support-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:16.287854+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/bilingual-remote-french-customer-support-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:25.921661+00:00"
+  },
   "https://algeria.mimusjobs.com/job/business-development-manager/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-10-23T10:13:41.081267+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/business-development-partnerships/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:05.593317+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/business-unit-executive/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:05.453008+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/charge-de-marketing-digital/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:46.156907+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/charge-de-mission-communication-f-h-institut-francais-dalgerie-alger-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:57.611557+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/charge-de-mission-communication-f-h-institut-francais-dalgerie-alger/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:29.707715+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/charge-de-mission-universitaire-f-h-institut-francais-dalgerie-alger-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:18.725431+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/charge-de-mission-universitaire-f-h-institut-francais-dalgerie-alger-3/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:38.928238+00:00"
   },
   "https://algeria.mimusjobs.com/job/charge-de-mission-universitaire-f-h-institut-francais-dalgerie-alger/": {
     "result": "success",
@@ -2315,11 +2489,41 @@
     "status": 200,
     "timestamp": "2026-10-10T11:07:49.700846+00:00"
   },
+  "https://algeria.mimusjobs.com/job/chargee-dacquisition-digitale-media-buyer-senior-_-h-f_-algerie-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:43.766665+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/chargee-dacquisition-digitale-media-buyer-senior-_-h-f_-algerie/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:56.978663+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/chargee-de-communication-digitale-femme-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:03.699849+00:00"
+  },
   "https://algeria.mimusjobs.com/job/chargee-de-communication-digitale-femme/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-11-03T13:29:35.384783+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/chargee-de-relation-patient-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:09.628147+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/chargee-de-relation-patient/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:56.417634+00:00"
   },
   "https://algeria.mimusjobs.com/job/chief-business-unit-executive/": {
     "result": "success",
@@ -2327,17 +2531,59 @@
     "status": 200,
     "timestamp": "2026-10-14T10:16:34.840107+00:00"
   },
+  "https://algeria.mimusjobs.com/job/clinical-account-manager-dental-implants-francophone-africa/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:21.938242+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/clinical-account-manager-dental-implants-french-african-countries/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:12.170671+00:00"
+  },
   "https://algeria.mimusjobs.com/job/composer-for-video-game-soundtracks/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-11-10T13:04:59.768341+00:00"
   },
+  "https://algeria.mimusjobs.com/job/coordinateur-logistique/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:45.509599+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/copywriter/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:28.032760+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/corporate-communications-marketing-manager/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:20.720147+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/customer-success-manager/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:03.131417+00:00"
+  },
   "https://algeria.mimusjobs.com/job/customer-support-specialist-french-speaking/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-11-23T14:30:01.362870+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/digitalization-transit-systems-senior-customs-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:05.361830+00:00"
   },
   "https://algeria.mimusjobs.com/job/directeur-agence/": {
     "result": "success",
@@ -2350,6 +2596,12 @@
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-11-22T12:44:17.738303+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/director-of-human-resources/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:34.094280+00:00"
   },
   "https://algeria.mimusjobs.com/job/electronic-technician/": {
     "result": "success",
@@ -2393,11 +2645,35 @@
     "status": 200,
     "timestamp": "2026-11-16T12:53:24.408879+00:00"
   },
+  "https://algeria.mimusjobs.com/job/football-sports-data-analyst-kuala-algeria/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:50.922916+00:00"
+  },
   "https://algeria.mimusjobs.com/job/francophone-customer-support-representative-remote/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-11-09T13:23:20.205456+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/francophone-remote-customer-support-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:29.108816+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/french-english-bilingual-customer-service-representative/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:04.268936+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/french-language-ai-trainer-freelance-healthcare-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:42.845825+00:00"
   },
   "https://algeria.mimusjobs.com/job/french-language-customer-support-representative/": {
     "result": "success",
@@ -2405,11 +2681,41 @@
     "status": 200,
     "timestamp": "2026-12-13T19:54:54.079543+00:00"
   },
+  "https://algeria.mimusjobs.com/job/french-proficiency-environment-ai-trainer-freelance/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:37.595476+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/french-speaking-client-support-representative/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:34.390996+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/french-speaking-customer-support-representative/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:27.128527+00:00"
+  },
   "https://algeria.mimusjobs.com/job/french-speaking-remote-customer-support-specialist/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-12-16T00:52:51.144203+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/full-stack-developer/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:27.899636+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/global-business-development-partner-commission-based/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:49.718133+00:00"
   },
   "https://algeria.mimusjobs.com/job/global-operations-manager-commercial/": {
     "result": "success",
@@ -2423,6 +2729,60 @@
     "status": 200,
     "timestamp": "2026-11-30T15:24:24.190554+00:00"
   },
+  "https://algeria.mimusjobs.com/job/head-of-marketing/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:40.623505+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/high-net-worth-investment-advisor-golden-visa/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:15.872767+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/hnw-investment-advisor-golden-visa/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:00.621041+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/hr-manager/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:39.407614+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/industrial-equipment-operator-i-49/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:21.258657+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ingenieur-automatisme-f-h/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:40.003487+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ingenieur-en-genie-civil/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:46.063414+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ingenieur-maintenance-process-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:30.911438+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ingenieur-maintenance-process-3/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:53.951404+00:00"
+  },
   "https://algeria.mimusjobs.com/job/ingenieur-maintenance-process/": {
     "result": "success",
     "site": "Algeria",
@@ -2434,6 +2794,12 @@
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-11-30T15:20:54.172880+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/international-public-relations-country-manager/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:07.324584+00:00"
   },
   "https://algeria.mimusjobs.com/job/junior-digital-project-coordinator-english-speaker/": {
     "result": "success",
@@ -2483,11 +2849,29 @@
     "status": 200,
     "timestamp": "2026-11-06T12:47:41.547922+00:00"
   },
+  "https://algeria.mimusjobs.com/job/metreur/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:07.875325+00:00"
+  },
   "https://algeria.mimusjobs.com/job/mgr-guest-relation/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-12-03T04:01:55.724933+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/operator-i/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:45.437590+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/packet-core-support-operations-engineer/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:10.228234+00:00"
   },
   "https://algeria.mimusjobs.com/job/planificateur-de-chantier/": {
     "result": "success",
@@ -2501,11 +2885,35 @@
     "status": 200,
     "timestamp": "2026-10-02T11:05:26.317522+00:00"
   },
+  "https://algeria.mimusjobs.com/job/professional-video-and-multimedia-content-editor/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:06.774608+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/professional-video-content-editor-and-multimedia-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:53.958294+00:00"
+  },
   "https://algeria.mimusjobs.com/job/qhse/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-10-31T11:37:34.188897+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/receptionniste-h-f-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:26.086670+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/receptionniste-h-f-3/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:52.742627+00:00"
   },
   "https://algeria.mimusjobs.com/job/receptionniste-h-f/": {
     "result": "success",
@@ -2543,6 +2951,18 @@
     "status": 200,
     "timestamp": "2026-12-16T15:58:05.478361+00:00"
   },
+  "https://algeria.mimusjobs.com/job/rejoignez-lelite-du-support-client-bilingue-francais-anglais-100-teletravail-5/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:32.743415+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/rejoignez-lelite-du-support-client-bilingue-francais-anglais-100-teletravail-6/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:33.170784+00:00"
+  },
   "https://algeria.mimusjobs.com/job/rejoignez-lelite-du-support-client-bilingue-francais-anglais-100-teletravail/": {
     "result": "success",
     "site": "Algeria",
@@ -2555,11 +2975,29 @@
     "status": 200,
     "timestamp": "2026-12-17T11:32:20.012337+00:00"
   },
+  "https://algeria.mimusjobs.com/job/remote-french-speaking-customer-support-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:19.934517+00:00"
+  },
   "https://algeria.mimusjobs.com/job/representante-du-service-a-la-clientele-bilingue-francais-anglais-teletravail/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-12-04T05:24:45.326909+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/responsable-informatique-pays-m-f-d-2-6-ans-dexperience-trilingue/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:30.457053+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/sales-analyst-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:35.744138+00:00"
   },
   "https://algeria.mimusjobs.com/job/sales-representative/": {
     "result": "success",
@@ -2591,11 +3029,41 @@
     "status": 200,
     "timestamp": "2026-12-19T10:43:18.456204+00:00"
   },
+  "https://algeria.mimusjobs.com/job/senior-border-operations-and-joint-border-post-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:23.680164+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/senior-corridor-management-authority-leader/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:15.148159+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/senior-corridor-performance-analyst/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:18.843238+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/senior-expert-in-customs-digitalization-transit-systems/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:13.876947+00:00"
+  },
   "https://algeria.mimusjobs.com/job/senior-marketing-sales-lead/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-12-06T13:37:41.923904+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/senior-motion-graphics-designer/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:44.274075+00:00"
   },
   "https://algeria.mimusjobs.com/job/senior-network-planner-damascus-fiber-infrastructure/": {
     "result": "success",
@@ -2645,6 +3113,24 @@
     "status": 200,
     "timestamp": "2026-11-18T13:11:05.550712+00:00"
   },
+  "https://algeria.mimusjobs.com/job/senior-telecom-commissioning-technician/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:03:57.589347+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/senior-transport-data-systems-specialist/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:17.636813+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/service-client-carrosserie/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:41.334789+00:00"
+  },
   "https://algeria.mimusjobs.com/job/site-installation-technicien/": {
     "result": "success",
     "site": "Algeria",
@@ -2669,6 +3155,24 @@
     "status": 200,
     "timestamp": "2026-12-01T22:44:05.568729+00:00"
   },
+  "https://algeria.mimusjobs.com/job/special-education-paraprofessional/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:06.117209+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/specialiste-bilingue-francais-anglais-du-support-client-voix-et-chat-2/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:37.723971+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/specialiste-bilingue-francais-anglais-du-support-client-voix-et-chat/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:37.990701+00:00"
+  },
   "https://algeria.mimusjobs.com/job/specialized-video-data-collection-specialist/": {
     "result": "success",
     "site": "Algeria",
@@ -2687,17 +3191,77 @@
     "status": 200,
     "timestamp": "2026-10-09T11:52:57.517947+00:00"
   },
+  "https://algeria.mimusjobs.com/job/strategic-communications-marketing-manager/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:10.963408+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/strategic-partnerships-business-development-lead/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:49.127904+00:00"
+  },
   "https://algeria.mimusjobs.com/job/summer-2026-food-service-team-member-internal-hiring/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-11-27T14:03:32.160432+00:00"
   },
+  "https://algeria.mimusjobs.com/job/superviseur-dentrepot/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:01.277306+00:00"
+  },
   "https://algeria.mimusjobs.com/job/superviseur-logistique-et-achats-cdi/": {
     "result": "success",
     "site": "Algeria",
     "status": 200,
     "timestamp": "2026-10-09T11:56:09.940293+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/supervisor-commissioning-process/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:20.636442+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/team-leader/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:14.581009+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/technicien-maintenance-junior/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:24.395127+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/technicien/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:24.265890+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/territory-manager/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:47.855922+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/ticketing-sales-representative-algiers-algeria/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:42.431968+00:00"
+  },
+  "https://algeria.mimusjobs.com/job/transport-legal-reform-senior-consultant/": {
+    "result": "success",
+    "site": "Algeria",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:11.440342+00:00"
   },
   "https://algeria.mimusjobs.com/job/value-stream-optimization-intern/": {
     "result": "success",
@@ -3539,11 +4103,47 @@
     "status": 200,
     "timestamp": "2026-11-03T13:29:37.721391+00:00"
   },
+  "https://angola.mimusjobs.com/job/ai-focused-senior-software-engineer-typescript/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:28.341980+00:00"
+  },
+  "https://angola.mimusjobs.com/job/ai-language-quality-assessor-portuguese-remote/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:21.110144+00:00"
+  },
   "https://angola.mimusjobs.com/job/ai-linguistic-quality-evaluator-portuguese-15-3-hr-remote/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-12-23T14:05:01.151594+00:00"
+  },
+  "https://angola.mimusjobs.com/job/ai-quality-analyst-remote-portuguese-2/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:19.412908+00:00"
+  },
+  "https://angola.mimusjobs.com/job/ai-quality-analyst-remote-portuguese/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:02.847329+00:00"
+  },
+  "https://angola.mimusjobs.com/job/ai-quality-assurance-analyst-portuguese-remote/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:36.505485+00:00"
+  },
+  "https://angola.mimusjobs.com/job/ai-quality-assurance-analyst-remote-portuguese/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:09.019475+00:00"
   },
   "https://angola.mimusjobs.com/job/angola-calais-maintenance-supervisor-m-f-d/": {
     "result": "success",
@@ -3557,11 +4157,77 @@
     "status": 200,
     "timestamp": "2026-11-17T13:19:34.378123+00:00"
   },
+  "https://angola.mimusjobs.com/job/angola-country-manager-representative/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:20.049769+00:00"
+  },
+  "https://angola.mimusjobs.com/job/angola-couples-maintenance-supervisor-m-f-d/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:17.496329+00:00"
+  },
+  "https://angola.mimusjobs.com/job/angolan-business-development-representative/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:26.686515+00:00"
+  },
+  "https://angola.mimusjobs.com/job/angolan-certified-multi-discipline-ndt-technician/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:04.100456+00:00"
+  },
+  "https://angola.mimusjobs.com/job/angolan-couples-maintenance-supervisor/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:31.676180+00:00"
+  },
+  "https://angola.mimusjobs.com/job/angolan-graduate-trainee-program-at-deloitte-2026/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:27.292896+00:00"
+  },
+  "https://angola.mimusjobs.com/job/angolan-national-ndt-technician-multi-disciplinary/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:35.574410+00:00"
+  },
   "https://angola.mimusjobs.com/job/candidatura-espontanea-2/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-25T14:26:36.705634+00:00"
+  },
+  "https://angola.mimusjobs.com/job/candidatura-espontanea-3/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:12.679773+00:00"
+  },
+  "https://angola.mimusjobs.com/job/candidatura-espontanea-4/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:25.473150+00:00"
+  },
+  "https://angola.mimusjobs.com/job/candidatura-espontanea-5/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:39.207741+00:00"
+  },
+  "https://angola.mimusjobs.com/job/candidatura-espontanea-6/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:47.332751+00:00"
   },
   "https://angola.mimusjobs.com/job/candidatura-espontanea/": {
     "result": "success",
@@ -3575,11 +4241,23 @@
     "status": 200,
     "timestamp": "2026-11-16T12:53:25.579367+00:00"
   },
+  "https://angola.mimusjobs.com/job/casais-angola-tecnico-de-controlo-de-gestao-industrial-m-f-d/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:31.967143+00:00"
+  },
   "https://angola.mimusjobs.com/job/central-africa-commercial-financial-reporting-senior-manager/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-10-09T11:52:58.660497+00:00"
+  },
+  "https://angola.mimusjobs.com/job/civil-construction-electrician-angola-m-f/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:24.877993+00:00"
   },
   "https://angola.mimusjobs.com/job/civil-construction-electrician-m-f-angola/": {
     "result": "success",
@@ -3593,11 +4271,23 @@
     "status": 200,
     "timestamp": "2026-11-14T11:41:55.242889+00:00"
   },
+  "https://angola.mimusjobs.com/job/consumer-insights-pr-manager/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:47.292011+00:00"
+  },
   "https://angola.mimusjobs.com/job/consumer-insights-pr-strategy-manager/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-06T12:47:43.937980+00:00"
+  },
+  "https://angola.mimusjobs.com/job/consumer-insights-public-relations-manager/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:55.163573+00:00"
   },
   "https://angola.mimusjobs.com/job/contract-administrator/": {
     "result": "success",
@@ -3605,11 +4295,47 @@
     "status": 200,
     "timestamp": "2026-12-01T22:44:07.995383+00:00"
   },
+  "https://angola.mimusjobs.com/job/contracts-compliance-specialist/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:44.153809+00:00"
+  },
   "https://angola.mimusjobs.com/job/coordenador-de-om-m-f-d-angola/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-12-10T21:06:32.892851+00:00"
+  },
+  "https://angola.mimusjobs.com/job/country-director-for-tanzania/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:52.142250+00:00"
+  },
+  "https://angola.mimusjobs.com/job/customer-service-sales-representative/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:14.663862+00:00"
+  },
+  "https://angola.mimusjobs.com/job/customer-success-product-owner/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:55.174450+00:00"
+  },
+  "https://angola.mimusjobs.com/job/data-digital-engineer-vie-angola/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:12.696984+00:00"
+  },
+  "https://angola.mimusjobs.com/job/data-engineer-digital-specialist-vie-angola/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:18.295702+00:00"
   },
   "https://angola.mimusjobs.com/job/deloitte-angola-2026-new-graduate-program/": {
     "result": "success",
@@ -3623,11 +4349,35 @@
     "status": 200,
     "timestamp": "2026-11-11T12:53:27.192746+00:00"
   },
+  "https://angola.mimusjobs.com/job/director-de-operacoes-estruturadas/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:13.369642+00:00"
+  },
+  "https://angola.mimusjobs.com/job/director-of-franchise-operations-for-mid-africa/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:18.210230+00:00"
+  },
   "https://angola.mimusjobs.com/job/director-of-human-resources/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-12-11T21:50:46.046594+00:00"
+  },
+  "https://angola.mimusjobs.com/job/director-of-sales-operations/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:48.500816+00:00"
+  },
+  "https://angola.mimusjobs.com/job/drill-bit-applications-engineer/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:35.295622+00:00"
   },
   "https://angola.mimusjobs.com/job/eletricista-1/": {
     "result": "success",
@@ -3635,17 +4385,59 @@
     "status": 200,
     "timestamp": "2026-11-13T12:19:25.996397+00:00"
   },
+  "https://angola.mimusjobs.com/job/encarregadoa-de-construcao-civil-2/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:06.658096+00:00"
+  },
+  "https://angola.mimusjobs.com/job/encarregadoa-de-construcao-civil/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:58.839943+00:00"
+  },
+  "https://angola.mimusjobs.com/job/energy-sector-development-specialist-angola/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:41.629292+00:00"
+  },
+  "https://angola.mimusjobs.com/job/facilities-maintenance-and-operations-manager/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:29.242402+00:00"
+  },
   "https://angola.mimusjobs.com/job/facilities-maintenance-operations-supervisor/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-12-19T10:43:20.825175+00:00"
   },
+  "https://angola.mimusjobs.com/job/facility-maintenance-operations-manager/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:38.201235+00:00"
+  },
   "https://angola.mimusjobs.com/job/field-logging-while-drilling-specialist/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-09T13:23:21.422318+00:00"
+  },
+  "https://angola.mimusjobs.com/job/financial-controller-plant-operations/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:58.206832+00:00"
+  },
+  "https://angola.mimusjobs.com/job/financial-operations-manager-manufacturing/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:04.371406+00:00"
   },
   "https://angola.mimusjobs.com/job/full-stack-application-development-engineer/": {
     "result": "success",
@@ -3659,6 +4451,12 @@
     "status": 200,
     "timestamp": "2026-10-08T11:56:31.808662+00:00"
   },
+  "https://angola.mimusjobs.com/job/global-localization-experts-showcase-special-edition/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:36.382660+00:00"
+  },
   "https://angola.mimusjobs.com/job/global-sales-team-leader/": {
     "result": "success",
     "site": "Angola",
@@ -3671,11 +4469,41 @@
     "status": 200,
     "timestamp": "2026-12-09T18:34:15.551184+00:00"
   },
+  "https://angola.mimusjobs.com/job/hiv-aids-srh-technical-advisor/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:15.796595+00:00"
+  },
+  "https://angola.mimusjobs.com/job/hse-support-intern-occupational-safety/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:53.348211+00:00"
+  },
   "https://angola.mimusjobs.com/job/hse-support-intern-safety-environmental/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-10-12T12:30:49.732220+00:00"
+  },
+  "https://angola.mimusjobs.com/job/interior-maintenance-renovation-project-manager/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:10.944656+00:00"
+  },
+  "https://angola.mimusjobs.com/job/international-project-design-engineer-and-planner-angola-5-months/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:01.835811+00:00"
+  },
+  "https://angola.mimusjobs.com/job/international-project-design-engineer-planner-angola-5-months/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:52.744065+00:00"
   },
   "https://angola.mimusjobs.com/job/lead-ai-quality-analytics-engineer/": {
     "result": "success",
@@ -3683,11 +4511,35 @@
     "status": 200,
     "timestamp": "2026-11-05T16:07:15.267421+00:00"
   },
+  "https://angola.mimusjobs.com/job/lead-frontend-development-engineer/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:46.650772+00:00"
+  },
+  "https://angola.mimusjobs.com/job/led-dd-field-services-specialist/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:23.507580+00:00"
+  },
+  "https://angola.mimusjobs.com/job/led-dd-services-field-operations-specialist/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:03:59.041453+00:00"
+  },
   "https://angola.mimusjobs.com/job/led-dd-services-field-technical-specialist/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-10T13:05:00.967332+00:00"
+  },
+  "https://angola.mimusjobs.com/job/level-3-ndt-technician-rope-access-angola-nationals/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:36.779858+00:00"
   },
   "https://angola.mimusjobs.com/job/level-3-ndt-technician-rope-access-angolan-nationals-only/": {
     "result": "success",
@@ -3695,17 +4547,47 @@
     "status": 200,
     "timestamp": "2026-11-23T14:30:03.809364+00:00"
   },
+  "https://angola.mimusjobs.com/job/level-3-rope-access-ndt-technician-angolan-nationals-only/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:07.815971+00:00"
+  },
   "https://angola.mimusjobs.com/job/localization-experts-featured-in-special-episode/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-10-31T11:34:15.256678+00:00"
   },
+  "https://angola.mimusjobs.com/job/localization-specialists-spotlight-key-episode/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:49.079156+00:00"
+  },
+  "https://angola.mimusjobs.com/job/logistics-operations-manager-angola/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:46.710837+00:00"
+  },
   "https://angola.mimusjobs.com/job/maintenance-controller-m-f-angola/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-10-05T11:47:28.512375+00:00"
+  },
+  "https://angola.mimusjobs.com/job/maintenance-management-system-coordinator/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:41.213738+00:00"
+  },
+  "https://angola.mimusjobs.com/job/marine-services-inspector-for-vessels-in-angola/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:43.643867+00:00"
   },
   "https://angola.mimusjobs.com/job/mecanico-1-2/": {
     "result": "success",
@@ -3718,6 +4600,12 @@
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-04T13:13:41.095486+00:00"
+  },
+  "https://angola.mimusjobs.com/job/mecanico-3-2/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:26.815633+00:00"
   },
   "https://angola.mimusjobs.com/job/mecanico-3/": {
     "result": "success",
@@ -3743,6 +4631,12 @@
     "status": 200,
     "timestamp": "2026-11-12T12:41:33.931397+00:00"
   },
+  "https://angola.mimusjobs.com/job/methods-engineer-construction-engineering/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:43.062271+00:00"
+  },
   "https://angola.mimusjobs.com/job/mid-africa-franchise-operations-director/": {
     "result": "success",
     "site": "Angola",
@@ -3761,11 +4655,47 @@
     "status": 200,
     "timestamp": "2026-11-22T12:44:20.105712+00:00"
   },
+  "https://angola.mimusjobs.com/job/operations-and-maintenance-coordinator-m-f-d-angola/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:50.335914+00:00"
+  },
   "https://angola.mimusjobs.com/job/operations-manager-angola/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-10-01T11:14:26.429205+00:00"
+  },
+  "https://angola.mimusjobs.com/job/outside-recovery-associate/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:31.528411+00:00"
+  },
+  "https://angola.mimusjobs.com/job/payroll-coordinator-angola/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:51.534953+00:00"
+  },
+  "https://angola.mimusjobs.com/job/payroll-coordinator-for-angola-operations/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:38.798092+00:00"
+  },
+  "https://angola.mimusjobs.com/job/portuguese-language-expert-remote-15-hr/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:24.714462+00:00"
+  },
+  "https://angola.mimusjobs.com/job/preparador-de-eletricidade-e-instrumentacao/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:28.502182+00:00"
   },
   "https://angola.mimusjobs.com/job/professional-cash-handling-associate/": {
     "result": "success",
@@ -3773,11 +4703,23 @@
     "status": 200,
     "timestamp": "2026-11-08T11:48:11.406689+00:00"
   },
+  "https://angola.mimusjobs.com/job/professional-full-stack-software-engineer/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:10.271262+00:00"
+  },
   "https://angola.mimusjobs.com/job/professional-sales-consultant-service-solutions/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-02T13:48:09.378148+00:00"
+  },
+  "https://angola.mimusjobs.com/job/professional-sales-specialist-for-service-solutions/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:02.485187+00:00"
   },
   "https://angola.mimusjobs.com/job/qa-lead-in-portuguese-remote/": {
     "result": "success",
@@ -3797,6 +4739,12 @@
     "status": 200,
     "timestamp": "2026-11-24T15:07:08.372225+00:00"
   },
+  "https://angola.mimusjobs.com/job/quality-assurance-analyst-for-ai-systems-portuguese/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:21.844692+00:00"
+  },
   "https://angola.mimusjobs.com/job/regional-business-operations-director/": {
     "result": "success",
     "site": "Angola",
@@ -3809,11 +4757,29 @@
     "status": 200,
     "timestamp": "2026-12-04T05:24:47.712748+00:00"
   },
+  "https://angola.mimusjobs.com/job/regional-manager/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:22.475364+00:00"
+  },
   "https://angola.mimusjobs.com/job/regional-sales-operations-manager/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-28T13:21:13.049724+00:00"
+  },
+  "https://angola.mimusjobs.com/job/remote-portuguese-content-analyst/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:08.527093+00:00"
+  },
+  "https://angola.mimusjobs.com/job/remote-portuguese-customer-support-specialist/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:09.731871+00:00"
   },
   "https://angola.mimusjobs.com/job/remote-portuguese-data-annotation-specialist/": {
     "result": "success",
@@ -3827,11 +4793,41 @@
     "status": 200,
     "timestamp": "2026-11-15T12:15:27.994279+00:00"
   },
+  "https://angola.mimusjobs.com/job/remote-portuguese-language-specialist/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:40.131141+00:00"
+  },
+  "https://angola.mimusjobs.com/job/remote-qa-lead-portuguese-language-specialist/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:00.055169+00:00"
+  },
+  "https://angola.mimusjobs.com/job/remote-quality-assurance-lead-portuguese/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:13.459164+00:00"
+  },
   "https://angola.mimusjobs.com/job/safety-and-health-assistant-intern/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-12-05T13:27:38.306233+00:00"
+  },
+  "https://angola.mimusjobs.com/job/sales-solutions-engineer-flarehawk/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:08.226457+00:00"
+  },
+  "https://angola.mimusjobs.com/job/seguranca-2/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:41.855762+00:00"
   },
   "https://angola.mimusjobs.com/job/seguranca/": {
     "result": "success",
@@ -3851,17 +4847,59 @@
     "status": 200,
     "timestamp": "2026-10-09T11:56:23.504026+00:00"
   },
+  "https://angola.mimusjobs.com/job/senior-ai-quality-data-analytics-engineer/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:23.181430+00:00"
+  },
+  "https://angola.mimusjobs.com/job/senior-contract-management-specialist/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:30.315079+00:00"
+  },
   "https://angola.mimusjobs.com/job/senior-country-representative-angola/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-27T14:03:34.555279+00:00"
   },
+  "https://angola.mimusjobs.com/job/senior-data-engineer-ai-quality-assurance/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:15.076860+00:00"
+  },
   "https://angola.mimusjobs.com/job/senior-director-commercial-financial-reporting-central-africa/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-30T15:20:56.515357+00:00"
+  },
+  "https://angola.mimusjobs.com/job/senior-expert-in-youth-employment-and-skills-development/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:29.545293+00:00"
+  },
+  "https://angola.mimusjobs.com/job/senior-financial-manager-manufacturing-operations/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:36.951346+00:00"
+  },
+  "https://angola.mimusjobs.com/job/senior-frontend-development-lead/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:35.162741+00:00"
+  },
+  "https://angola.mimusjobs.com/job/senior-full-stack-software-engineer/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:19.504510+00:00"
   },
   "https://angola.mimusjobs.com/job/senior-marine-surveyor-operational-ships-angola/": {
     "result": "success",
@@ -3875,11 +4913,35 @@
     "status": 200,
     "timestamp": "2026-12-20T10:43:22.811223+00:00"
   },
+  "https://angola.mimusjobs.com/job/senior-qa-lead-portuguese-markets-remote/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:03.061334+00:00"
+  },
   "https://angola.mimusjobs.com/job/senior-sales-account-executive/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-10-13T12:33:35.119943+00:00"
+  },
+  "https://angola.mimusjobs.com/job/senior-sales-engineer-flarehawk/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:47.915566+00:00"
+  },
+  "https://angola.mimusjobs.com/job/senior-sales-team-leader/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:56.374406+00:00"
+  },
+  "https://angola.mimusjobs.com/job/senior-software-engineer-ai-integration-typescript/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:42.554731+00:00"
   },
   "https://angola.mimusjobs.com/job/senior-solids-control-and-free-flow-specialist/": {
     "result": "success",
@@ -3887,11 +4949,35 @@
     "status": 200,
     "timestamp": "2026-11-20T13:01:15.004539+00:00"
   },
+  "https://angola.mimusjobs.com/job/senior-youth-skills-and-employment-development-specialist/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:44.943865+00:00"
+  },
+  "https://angola.mimusjobs.com/job/software-engineer-full-stack-development/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:04.911676+00:00"
+  },
+  "https://angola.mimusjobs.com/job/specialist-in-service-sales-and-customer-relations/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:09.083646+00:00"
+  },
   "https://angola.mimusjobs.com/job/specialist-in-service-sales-solutions/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-12-12T20:36:31.508297+00:00"
+  },
+  "https://angola.mimusjobs.com/job/tanzania-country-operations-director/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:06:58.915979+00:00"
   },
   "https://angola.mimusjobs.com/job/tanzania-country-operations-manager/": {
     "result": "success",
@@ -3911,6 +4997,18 @@
     "status": 200,
     "timestamp": "2026-12-07T15:33:23.493784+00:00"
   },
+  "https://angola.mimusjobs.com/job/tecnico-comercial-3/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:05:55.770699+00:00"
+  },
+  "https://angola.mimusjobs.com/job/tecnico-comercial-4/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:01.889260+00:00"
+  },
   "https://angola.mimusjobs.com/job/tecnico-comercial/": {
     "result": "success",
     "site": "Angola",
@@ -3922,6 +5020,12 @@
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-26T14:12:54.051882+00:00"
+  },
+  "https://angola.mimusjobs.com/job/tecnico-de-frio-m-f-angola-3/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:16.392287+00:00"
   },
   "https://angola.mimusjobs.com/job/tecnico-de-frio-m-f-angola/": {
     "result": "success",
@@ -3935,17 +5039,35 @@
     "status": 200,
     "timestamp": "2026-12-03T04:01:58.153994+00:00"
   },
+  "https://angola.mimusjobs.com/job/tecnico-de-importacao-3/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:33.330564+00:00"
+  },
   "https://angola.mimusjobs.com/job/tecnico-de-importacao/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-10-10T11:07:50.879946+00:00"
   },
+  "https://angola.mimusjobs.com/job/tecnico-de-transformacao-digital/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:25.608459+00:00"
+  },
   "https://angola.mimusjobs.com/job/territory-manager/": {
     "result": "success",
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-12-13T19:54:55.274187+00:00"
+  },
+  "https://angola.mimusjobs.com/job/totalenergies-graduate-development-internship-program/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:07:48.547921+00:00"
   },
   "https://angola.mimusjobs.com/job/totalenergies-graduate-development-program-intern/": {
     "result": "success",
@@ -3958,6 +5080,18 @@
     "site": "Angola",
     "status": 200,
     "timestamp": "2026-11-26T14:09:46.175124+00:00"
+  },
+  "https://angola.mimusjobs.com/job/totalenergies-young-graduate-internship-program/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:13.936223+00:00"
+  },
+  "https://angola.mimusjobs.com/job/tourism-and-hospitality-attache-2/": {
+    "result": "success",
+    "site": "Angola",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:32.114277+00:00"
   },
   "https://angola.mimusjobs.com/job/tourism-and-hospitality-attache/": {
     "result": "success",
@@ -4324,6 +5458,12 @@
     "site": "Antiguaandbarbuda",
     "status": 200,
     "timestamp": "2026-09-09T09:01:10.018474+00:00"
+  },
+  "https://antiguaandbarbuda.mimusjobs.com/job/peer-reviewer-anatomy-human-physiology-b418eb381be1a973/": {
+    "result": "success",
+    "site": "Antiguaandbarbuda",
+    "status": 200,
+    "timestamp": "2026-12-24T12:04:00.307158+00:00"
   },
   "https://antiguaandbarbuda.mimusjobs.com/job/philosophy-logic-reviewer/": {
     "result": "success",
